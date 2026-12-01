@@ -1,0 +1,136 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-on-tertiary-container: #940014;
+  --color-inverse-surface: #d4e3ff;
+  --color-surface-container-highest: #26354c;
+  --color-surface-container-lowest: #000e23;
+  --color-tertiary-container: #ff9b94;
+  --color-tertiary-fixed: #ffdad7;
+  --color-surface-container-low: #0b1c31;
+  --color-on-primary-container: #004f5e;
+  --color-on-tertiary-fixed: #410004;
+  --color-on-secondary-container: #c3daff;
+  --color-surface-container-high: #1b2b40;
+  --color-on-primary-fixed-variant: #004e5d;
+  --color-on-secondary: #00315d;
+  --color-on-error-container: #ffdad6;
+  --color-secondary: #a4c9ff;
+  --color-surface-container: #102035;
+  --color-on-secondary-fixed-variant: #004883;
+  --color-on-surface: #d4e3ff;
+  --color-error-container: #93000a;
+  --color-inverse-on-surface: #223147;
+  --color-on-primary: #003640;
+  --color-primary-container: #20c7e8;
+  --color-tertiary: #ffc3bf;
+  --color-background: #031429;
+  --color-primary-fixed: #adecff;
+  --color-inverse-primary: #00687a;
+  --color-outline: #869397;
+  --color-on-error: #690005;
+  --color-primary: #6ce1ff;
+  --color-on-primary-fixed: #001f26;
+  --color-on-surface-variant: #bbc9cd;
+  --color-surface-bright: #2b3a50;
+  --color-on-tertiary-fixed-variant: #930013;
+  --color-surface-tint: #40d7f9;
+  --color-surface-variant: #26354c;
+  --color-on-tertiary: #68000a;
+  --color-on-secondary-fixed: #001c39;
+  --color-error: #ffb4ab;
+  --color-secondary-fixed: #d4e3ff;
+  --color-surface-dim: #031429;
+  --color-surface: #031429;
+  --color-secondary-container: #0060ac;
+  --color-primary-fixed-dim: #40d7f9;
+  --color-tertiary-fixed-dim: #ffb3ad;
+  --color-secondary-fixed-dim: #a4c9ff;
+  --color-on-background: #d4e3ff;
+  --color-outline-variant: #3c494d;
+
+  --font-display: "Space Grotesk", "Noto Sans Arabic", sans-serif;
+  --font-sans: "Plus Jakarta Sans", "Noto Sans Arabic", sans-serif;
+  --font-arabic: "Noto Sans Arabic", "Plus Jakarta Sans", sans-serif;
+
+  --spacing-space-xs: 0.25rem;
+  --spacing-space-sm: 0.5rem;
+  --spacing-space-md: 1rem;
+  --spacing-space-lg: 1.5rem;
+  --spacing-space-xl: 2.5rem;
+  --spacing-margin: 2rem;
+  --spacing-margin-mobile: 1rem;
+  --spacing-gutter: 1.5rem;
+  --spacing-gutter-sm: 1rem;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #031429;
+    color: #d4e3ff;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    overscroll-behavior: none;
+  }
+}
+
+.font-display-face {
+  font-family: var(--font-display);
+}
+
+.font-arabic-face {
+  font-family: var(--font-arabic);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  user-select: none;
+}
+
+@keyframes laserSweep {
+  0%, 100% {
+    transform: translateX(-18%);
+    opacity: 0.45;
+  }
+  50% {
+    transform: translateX(18%);
+    opacity: 0.95;
+  }
+}
+
+@keyframes hudGlow {
+  0%, 100% {
+    box-shadow: 0 0 18px rgba(32, 199, 232, 0.16);
+  }
+  50% {
+    box-shadow: 0 0 32px rgba(108, 225, 255, 0.34);
+  }
+}
+
+.animate-laser-sweep {
+  animation: laserSweep 4.2s ease-in-out infinite;
+}
+
+.animate-hud-glow {
+  animation: hudGlow 3.6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-laser-sweep,
+  .animate-hud-glow {
+    animation: none;
+  }
+}

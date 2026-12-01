@@ -1,0 +1,949 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="fr"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300..800;1,300..800&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "on-tertiary-container": "#940014",
+          "inverse-surface": "#d4e3ff",
+          "surface-container-highest": "#26354c",
+          "surface-container-lowest": "#000e23",
+          "tertiary-container": "#ff9b94",
+          "tertiary-fixed": "#ffdad7",
+          "surface-container-low": "#0b1c31",
+          "on-primary-container": "#004f5e",
+          "on-tertiary-fixed": "#410004",
+          "on-secondary-container": "#c3daff",
+          "surface-container-high": "#1b2b40",
+          "on-primary-fixed-variant": "#004e5d",
+          "on-secondary": "#00315d",
+          "on-error-container": "#ffdad6",
+          "secondary": "#a4c9ff",
+          "surface-container": "#102035",
+          "on-secondary-fixed-variant": "#004883",
+          "on-surface": "#d4e3ff",
+          "error-container": "#93000a",
+          "inverse-on-surface": "#223147",
+          "on-primary": "#003640",
+          "primary-container": "#20c7e8",
+          "tertiary": "#ffc3bf",
+          "background": "#031429",
+          "primary-fixed": "#adecff",
+          "inverse-primary": "#00687a",
+          "outline": "#869397",
+          "on-error": "#690005",
+          "primary": "#6ce1ff",
+          "on-primary-fixed": "#001f26",
+          "on-surface-variant": "#bbc9cd",
+          "surface-bright": "#2b3a50",
+          "on-tertiary-fixed-variant": "#930013",
+          "surface-tint": "#40d7f9",
+          "surface-variant": "#26354c",
+          "on-tertiary": "#68000a",
+          "on-secondary-fixed": "#001c39",
+          "error": "#ffb4ab",
+          "secondary-fixed": "#d4e3ff",
+          "surface-dim": "#031429",
+          "surface": "#031429",
+          "secondary-container": "#0060ac",
+          "primary-fixed-dim": "#40d7f9",
+          "tertiary-fixed-dim": "#ffb3ad",
+          "secondary-fixed-dim": "#a4c9ff",
+          "on-background": "#d4e3ff",
+          "outline-variant": "#3c494d"
+        },
+        "borderRadius": {
+          "DEFAULT": "0.25rem",
+          "lg": "0.5rem",
+          "xl": "0.75rem",
+          "full": "9999px"
+        },
+        "spacing": {
+          "space-xl": "2.5rem",
+          "margin": "2rem",
+          "space-xs": "0.25rem",
+          "margin-mobile": "1rem",
+          "space-sm": "0.5rem",
+          "space-md": "1rem",
+          "space-lg": "1.5rem",
+          "gutter-sm": "1rem",
+          "gutter": "1.5rem"
+        },
+        "fontFamily": {
+          "title-md": [
+            "Plus Jakarta Sans"
+          ],
+          "body-md": [
+            "Plus Jakarta Sans"
+          ],
+          "body-sm": [
+            "Plus Jakarta Sans"
+          ],
+          "headline-sm": [
+            "Space Grotesk"
+          ],
+          "label-sm": [
+            "Space Grotesk"
+          ],
+          "label-md": [
+            "Space Grotesk"
+          ],
+          "display-lg": [
+            "Space Grotesk"
+          ],
+          "body-lg": [
+            "Plus Jakarta Sans"
+          ],
+          "headline-lg-mobile": [
+            "Space Grotesk"
+          ],
+          "headline-lg": [
+            "Space Grotesk"
+          ],
+          "display-lg-mobile": [
+            "Space Grotesk"
+          ],
+          "label-lg": [
+            "Space Grotesk"
+          ],
+          "headline-md": [
+            "Space Grotesk"
+          ]
+        },
+        "fontSize": {
+          "title-md": [
+            "18px",
+            {
+              "lineHeight": "26px",
+              "fontWeight": "600"
+            }
+          ],
+          "body-md": [
+            "14px",
+            {
+              "lineHeight": "22px",
+              "fontWeight": "400"
+            }
+          ],
+          "body-sm": [
+            "12px",
+            {
+              "lineHeight": "18px",
+              "fontWeight": "400"
+            }
+          ],
+          "headline-sm": [
+            "20px",
+            {
+              "lineHeight": "28px",
+              "fontWeight": "600"
+            }
+          ],
+          "label-sm": [
+            "10px",
+            {
+              "lineHeight": "14px",
+              "letterSpacing": "0.08em",
+              "fontWeight": "500"
+            }
+          ],
+          "label-md": [
+            "12px",
+            {
+              "lineHeight": "16px",
+              "letterSpacing": "0.06em",
+              "fontWeight": "500"
+            }
+          ],
+          "display-lg": [
+            "56px",
+            {
+              "lineHeight": "64px",
+              "letterSpacing": "-0.02em",
+              "fontWeight": "700"
+            }
+          ],
+          "body-lg": [
+            "16px",
+            {
+              "lineHeight": "26px",
+              "fontWeight": "400"
+            }
+          ],
+          "headline-lg-mobile": [
+            "26px",
+            {
+              "lineHeight": "34px",
+              "fontWeight": "600"
+            }
+          ],
+          "headline-lg": [
+            "32px",
+            {
+              "lineHeight": "40px",
+              "letterSpacing": "-0.01em",
+              "fontWeight": "600"
+            }
+          ],
+          "display-lg-mobile": [
+            "36px",
+            {
+              "lineHeight": "44px",
+              "letterSpacing": "-0.01em",
+              "fontWeight": "700"
+            }
+          ],
+          "label-lg": [
+            "14px",
+            {
+              "lineHeight": "20px",
+              "letterSpacing": "0.05em",
+              "fontWeight": "600"
+            }
+          ],
+          "headline-md": [
+            "24px",
+            {
+              "lineHeight": "32px",
+              "fontWeight": "600"
+            }
+          ]
+        }
+      },
+    },
+  }</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 right-0 z-50 bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-20 w-full px-margin flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-lg"><a class="flex items-center gap-space-md group" data-path="accueil" href="#"><div class="h-10 w-10 rounded-lg bg-surface-container-high flex items-center justify-center text-primary group-hover:bg-primary-container group-hover:text-on-primary-container transition-all"><span class="material-symbols-outlined text-[24px]">medical_services</span></div><div class="flex flex-col"><div class="flex items-center gap-space-xs"><span class="font-headline-sm text-headline-sm text-primary tracking-tight font-bold">Dr Younes Jeddin</span><span class="font-label-sm text-label-sm px-space-xs py-0.5 rounded bg-surface-container-highest text-primary font-medium tracking-wide">MD</span></div><span class="font-body-sm text-body-sm text-on-surface-variant">Chirurgie Urologique &amp; Andrologie · Kénitra</span></div></a><div class="hidden xl:flex items-center gap-space-xs pl-space-md"><span class="font-label-sm text-label-sm px-space-sm py-1 rounded-full bg-surface-container-high text-on-surface-variant font-medium">CNOM N° 12480</span><span class="font-label-sm text-label-sm px-space-sm py-1 rounded-full bg-surface-container-high text-on-surface-variant font-medium">Membre AFU</span><span class="font-label-sm text-label-sm px-space-sm py-1 rounded-full bg-surface-container-high text-on-surface-variant font-medium">EAU Fellow</span></div></div><nav class="hidden lg:flex items-center gap-space-xs" data-active-classes="bg-primary-container text-on-primary-container font-semibold rounded-lg"><a class="px-space-md py-2 font-label-lg text-label-lg rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="accueil" href="#">Accueil</a><a class="px-space-md py-2 font-label-lg text-label-lg rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="specialites" href="#">Spécialités</a><a class="px-space-md py-2 font-label-lg text-label-lg rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="atlas-3d" href="#">Atlas 3D</a><a class="px-space-md py-2 font-label-lg text-label-lg rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="honoraires-et-prise-en-charge" href="#">Honoraires &amp; Prise en charge</a><a class="px-space-md py-2 font-label-lg text-label-lg rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="cabinet-et-contact" href="#">Cabinet &amp; Contact</a></nav><div class="flex items-center gap-space-md"><a class="hidden sm:flex items-center gap-space-xs px-space-md py-2 rounded-lg bg-error-container text-on-error-container hover:bg-error hover:text-on-error transition-all shadow-[0_0_16px_rgba(147,0,10,0.35)]" data-path="urgences-colique-nephretique" href="#"><span class="material-symbols-outlined text-[18px]">e911_emergency</span><div class="flex flex-col text-left"><span class="font-label-sm text-label-sm font-bold uppercase tracking-wider">Urgence Calculs 24/7</span><span class="font-label-sm text-label-sm">Colique Néphrétique</span></div></a><div class="flex items-center bg-surface-container-high p-1 rounded-lg gap-1"><a class="px-2 py-1 rounded font-label-sm text-label-sm text-primary font-bold hover:bg-surface-container-highest hover:text-on-surface transition-colors" data-path="accueil" href="#">FR</a><span class="text-outline-variant font-label-sm text-label-sm">|</span><a class="px-2 py-1 rounded font-label-sm text-label-sm text-on-surface-variant hover:bg-surface-container-highest hover:text-on-surface transition-colors" data-path="accueil-ar" href="#">عربي</a></div><a class="flex items-center gap-space-xs px-space-md py-2.5 rounded-lg bg-primary-container text-on-primary-container font-label-lg text-label-lg font-bold hover:bg-primary-fixed hover:text-on-primary-fixed transition-all shadow-[0_0_16px_rgba(32,199,232,0.35)]" data-path="prendre-rdv" href="#"><span class="material-symbols-outlined text-[18px]">calendar_clock</span><span>Prendre RDV</span></a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-surface min-h-screen"><div class="flex flex-col w-full">
+<!-- Top Ambient Optical Scrim -->
+<div class="relative w-full overflow-hidden px-margin py-space-xl">
+<div class="absolute -top-32 left-1/2 -translate-x-1/2 w-[720px] h-[360px] bg-gradient-to-b from-primary/15 via-primary-container/10 to-transparent blur-3xl pointer-events-none rounded-full"></div>
+<!-- 1. Header Présentation DA & Brand Guidelines Master -->
+<div class="relative z-10 flex flex-col gap-space-md max-w-7xl mx-auto">
+<div class="flex flex-wrap items-center justify-between gap-space-md border-b-0 pb-2">
+<div class="flex items-center gap-space-sm">
+<span class="inline-flex items-center gap-1.5 px-space-sm py-1 rounded bg-surface-container-high text-primary font-label-sm text-label-sm tracking-wider uppercase">
+<span class="w-2 h-2 rounded-full bg-primary-container animate-pulse"></span>
+            Medical Technology Premium · Version Consolidée 2025
+          </span>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest">
+            DA-SPEC // REF: URO-KEN-2025
+          </span>
+</div>
+<div class="flex items-center gap-space-xs font-label-sm text-label-sm text-on-surface-variant">
+<span class="text-primary font-semibold">DIRECTION ARTISTIQUE OFFICIELLE</span>
+<span>·</span>
+<span>KÉNITRA, ROYAUME DU MAROC</span>
+</div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-end">
+<div class="lg:col-span-8 flex flex-col gap-space-xs">
+<p class="font-label-md text-label-md tracking-[0.25em] text-primary uppercase">Charte Graphique &amp; Normes Visuelles Institutionnelles</p>
+<h1 class="font-display-lg text-display-lg text-on-surface tracking-tight leading-none">
+            Brand Identity &amp; Visual System Master
+          </h1>
+<div class="flex flex-col sm:flex-row sm:items-baseline gap-space-sm pt-space-xs">
+<span class="font-headline-lg text-headline-lg text-primary font-bold">Dr Younes Jeddine</span>
+<span class="hidden sm:inline text-on-surface-variant text-headline-sm">—</span>
+<span class="font-headline-sm text-headline-sm text-on-surface-variant font-medium">Chirurgien Urologue</span>
+<span class="font-headline-sm text-headline-sm text-primary font-bold sm:ml-auto" dir="rtl">
+              د. يونس جدين <span class="text-on-surface-variant text-body-md font-normal font-title-md">· جراح المسالك البولية</span>
+</span>
+</div>
+</div>
+<div class="lg:col-span-4 flex flex-col justify-end">
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col gap-space-xs shadow-md">
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span>ACCÉLÉRATEUR DE MARQUE</span>
+<span class="text-primary font-bold">NIVEAU GLOBAL EXCELLENCE</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Harmonisation biomédicale des supports physiques, télémétriques, architecturaux et chirurgicaux du Cabinet Privé d'Urologie &amp; d'Andrologie.
+            </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="w-full px-margin flex flex-col gap-space-xl max-w-7xl mx-auto pb-space-xl">
+<!-- 2. Section A — Le Symbole & La Géométrie Sacrée Clinique -->
+<section class="flex flex-col gap-space-lg">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="h-6 w-1 rounded-full bg-primary"></span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">
+            01. Le Symbole &amp; La Géométrie Sacrée Clinique
+          </h2>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">
+          Architecture Morphologique 1:1
+        </span>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-stretch">
+<!-- Visual Master HUD Canvas -->
+<div class="lg:col-span-7 rounded-xl bg-surface-container-lowest p-space-lg flex flex-col items-center justify-center relative overflow-hidden shadow-xl min-h-[460px]">
+<!-- Grid Overlay Background -->
+<div class="absolute inset-0 opacity-15" style="background-image: radial-gradient(circle at 1px 1px, #20c7e8 1px, transparent 0); background-size: 24px 24px;"></div>
+<!-- Calibrations HUD Circles -->
+<div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+<div class="w-[340px] h-[340px] rounded-full border border-primary/20"></div>
+<div class="absolute w-[260px] h-[260px] rounded-full border border-dashed border-primary/15"></div>
+<div class="absolute w-[180px] h-[180px] rounded-full border border-primary/20"></div>
+<div class="absolute h-full w-[1px] bg-primary/10"></div>
+<div class="absolute w-full h-[1px] bg-primary/10"></div>
+</div>
+<!-- Master Emblem Graphic SVG (Precision Vector Replication) -->
+<div class="relative z-10 flex flex-col items-center">
+<svg class="w-64 h-64 drop-shadow-[0_0_28px_rgba(32,199,232,0.45)]" fill="none" viewbox="0 0 240 240" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<lineargradient gradientunits="userSpaceOnUse" id="chromeLeft" x1="40" x2="100" y1="40" y2="160">
+<stop offset="0%" stop-color="#FFFFFF"></stop>
+<stop offset="35%" stop-color="#B9C8D8"></stop>
+<stop offset="70%" stop-color="#728A9E"></stop>
+<stop offset="100%" stop-color="#34485B"></stop>
+</lineargradient>
+<lineargradient gradientunits="userSpaceOnUse" id="chromeRight" x1="200" x2="140" y1="40" y2="160">
+<stop offset="0%" stop-color="#FFFFFF"></stop>
+<stop offset="35%" stop-color="#B9C8D8"></stop>
+<stop offset="70%" stop-color="#728A9E"></stop>
+<stop offset="100%" stop-color="#34485B"></stop>
+</lineargradient>
+<lineargradient gradientunits="userSpaceOnUse" id="cyanCore" x1="120" x2="120" y1="70" y2="190">
+<stop offset="0%" stop-color="#6CE1FF"></stop>
+<stop offset="55%" stop-color="#20C7E8"></stop>
+<stop offset="100%" stop-color="#0060AC"></stop>
+</lineargradient>
+<filter filterunits="userSpaceOnUse" height="150" id="glowEmblem" width="100" x="70" y="50">
+<fegaussianblur result="blur" stddeviation="6"></fegaussianblur>
+<fecomposite in="SourceGraphic" in2="blur" operator="over"></fecomposite>
+</filter>
+</defs>
+<!-- Outer Halo Orbit Light -->
+<path d="M48 116C48 76 80 44 120 44C160 44 192 76 192 116" opacity="0.4" stroke="#20C7E8" stroke-dasharray="6 4" stroke-width="2"></path>
+<!-- Left Renal Wing (Chrome Sculpted Aspect) -->
+<path d="M72 64C50 78 40 106 48 132C56 156 80 170 102 154C114 145 118 130 114 114C110 98 94 92 84 88C78 85 74 76 78 70C80 67 83 66 86 66C94 66 102 74 105 82C108 90 114 94 120 94C126 94 132 90 135 82C138 74 146 66 154 66C157 66 160 67 162 70C166 76 162 85 156 88C146 92 130 98 126 114C122 130 126 145 138 154C160 170 184 156 192 132C200 106 190 78 168 64C148 52 134 50 120 50C106 50 92 52 72 64Z" fill="none"></path>
+<path d="M70 72C52 86 44 112 52 134C60 154 82 166 100 150C108 143 112 132 108 118C104 104 90 98 80 94C72 90 68 80 74 74C76 72 79 71 82 72" stroke="url(#chromeLeft)" stroke-linecap="round" stroke-linejoin="round" stroke-width="12"></path>
+<path d="M170 72C188 86 196 112 188 134C180 154 158 166 140 150C132 143 128 132 132 118C136 104 150 98 160 94C168 90 172 80 166 74C164 72 161 71 158 72" stroke="url(#chromeRight)" stroke-linecap="round" stroke-linejoin="round" stroke-width="12"></path>
+<!-- Central Cyan Conduit & Urinary Core Droplet -->
+<path d="M120 78V146" stroke="#20C7E8" stroke-linecap="round" stroke-width="6"></path>
+<path d="M120 144C111 144 104 151 104 160C104 172 120 190 120 190C120 190 136 172 136 160C136 151 129 144 120 144Z" fill="url(#cyanCore)" filter="url(#glowEmblem)"></path>
+<!-- Bottom Sphincteric / Vesical Cradle Arc -->
+<path d="M88 184C106 196 134 196 152 184" opacity="0.8" stroke="#20C7E8" stroke-linecap="round" stroke-width="4"></path>
+</svg>
+<div class="mt-space-md text-center">
+<span class="font-headline-sm text-headline-sm font-bold text-on-surface tracking-tight">EMBLÈME BIOMÉDICAL MASTER</span>
+<p class="font-label-sm text-label-sm text-primary tracking-widest mt-1">AXE DE SYMÉTRIE BILATÉRALE (ΔX = 0.00)</p>
+</div>
+</div>
+<!-- Bottom Telemetry HUD Bar -->
+<div class="absolute bottom-3 left-space-md right-space-md flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm pt-2">
+<span>RATIO MODULAIRE 1:1.00</span>
+<span class="text-primary">ANATOMIE RÉGÉNÉRATIVE &amp; LASER ENDO-UROLOGIQUE</span>
+<span>SPEC: CAD-VECTOR-01</span>
+</div>
+</div>
+<!-- Semantic Analysis Panel -->
+<div class="lg:col-span-5 flex flex-col justify-between gap-space-md">
+<div class="p-space-lg rounded-xl bg-surface-container flex flex-col gap-space-md shadow-md">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-widest">Exégèse Morphologique</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">3 Piliers Sémantiques Fondateurs</h3>
+<div class="flex flex-col gap-space-md">
+<div class="flex items-start gap-space-sm p-space-sm rounded-lg bg-surface-container-high">
+<div class="h-8 w-8 rounded bg-surface-container-highest flex items-center justify-center text-primary shrink-0 font-label-md font-bold">
+                  01
+                </div>
+<div class="flex flex-col">
+<span class="font-title-md text-title-md text-on-surface font-semibold">Les Ailes Rénales (Parenchyme &amp; Écrin)</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                    Double cornet sculpté en chrome poli matérialisant les reins gauche et droit, ainsi que l'enveloppe protectrice et bienveillante du geste chirurgical.
+                  </p>
+</div>
+</div>
+<div class="flex items-start gap-space-sm p-space-sm rounded-lg bg-surface-container-high">
+<div class="h-8 w-8 rounded bg-surface-container-highest flex items-center justify-center text-primary shrink-0 font-label-md font-bold">
+                  02
+                </div>
+<div class="flex flex-col">
+<span class="font-title-md text-title-md text-on-surface font-semibold">Le Cœur Électrique Cyan (Laser Holmium)</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                    Le filet central et sa goutte luminescente incarnent l'arbre urinaire désinhibé, la précision infinitésimale de la fibre laser et la désagrégation des lithiases.
+                  </p>
+</div>
+</div>
+<div class="flex items-start gap-space-sm p-space-sm rounded-lg bg-surface-container-high">
+<div class="h-8 w-8 rounded bg-surface-container-highest flex items-center justify-center text-primary shrink-0 font-label-md font-bold">
+                  03
+                </div>
+<div class="flex flex-col">
+<span class="font-title-md text-title-md text-on-surface font-semibold">L'Arche Inférieure Vésico-Sphinctérienne</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                    Socle courbe stabilisateur représentant l'intégrité de la vessie et la restauration fonctionnelle de la continence et de la vitalité masculine.
+                  </p>
+</div>
+</div>
+</div>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container-low flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[22px]">verified</span>
+<span class="font-label-md text-label-md text-on-surface">Validé Collège Chirurgical &amp; Déontologie</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">PROPORTIONS PROTÉGÉES OMPIC</span>
+</div>
+</div>
+</div>
+</section>
+<!-- 3. Section B — Les 4 Variantes Officielles du Logo -->
+<section class="flex flex-col gap-space-lg">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="h-6 w-1 rounded-full bg-primary"></span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">
+            02. Les 4 Variantes Officielles du Logotype
+          </h2>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">
+          Déclinaisons Chromatiques &amp; Contextuelles
+        </span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Variant 1: Master Dark -->
+<div class="flex flex-col rounded-xl bg-surface-container-lowest p-space-md shadow-lg relative overflow-hidden group">
+<div class="h-44 rounded-lg bg-surface flex flex-col items-center justify-center relative p-space-sm">
+<div class="w-16 h-16 rounded-full bg-primary/10 absolute filter blur-lg"></div>
+<!-- Minimal Vector Dark -->
+<svg class="w-16 h-16 relative z-10" fill="none" viewbox="0 0 240 240">
+<path d="M70 72C52 86 44 112 52 134C60 154 82 166 100 150C108 143 112 132 108 118C104 104 90 98 80 94C72 90 68 80 74 74C76 72 79 71 82 72" stroke="#FFFFFF" stroke-linecap="round" stroke-width="12"></path>
+<path d="M170 72C188 86 196 112 188 134C180 154 158 166 140 150C132 143 128 132 132 118C136 104 150 98 160 94C168 90 172 80 166 74C164 72 161 71 158 72" stroke="#B9C8D8" stroke-linecap="round" stroke-width="12"></path>
+<path d="M120 78V146" stroke="#20C7E8" stroke-linecap="round" stroke-width="6"></path>
+<path d="M120 144C111 144 104 151 104 160C104 172 120 190 120 190C120 190 136 172 136 160C136 151 129 144 120 144Z" fill="#20C7E8"></path>
+<path d="M88 184C106 196 134 196 152 184" stroke="#20C7E8" stroke-linecap="round" stroke-width="4"></path>
+</svg>
+<div class="mt-2 text-center">
+<span class="font-headline-sm text-[15px] font-bold text-on-surface block">Dr Younes Jeddine</span>
+<span class="font-label-sm text-[9px] text-primary tracking-widest uppercase block">Chirurgien Urologue</span>
+</div>
+</div>
+<div class="mt-space-sm flex flex-col gap-1">
+<div class="flex items-center justify-between">
+<span class="font-title-md text-title-md text-on-surface font-semibold">VARIANTE 01 · MASTER DARK</span>
+<span class="font-label-sm text-label-sm px-1.5 py-0.5 rounded bg-primary-container text-on-primary-container font-bold">PRINCIPALE</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Usage préférentiel : Environnements digitaux immersifs, écrans scialytiques, consoles robotiques et site web.
+            </p>
+</div>
+</div>
+<!-- Variant 2: Master Light / Clinique -->
+<div class="flex flex-col rounded-xl bg-surface-container-high p-space-md shadow-lg relative overflow-hidden group">
+<div class="h-44 rounded-lg bg-[#F4F8FC] flex flex-col items-center justify-center p-space-sm text-[#00315D]">
+<!-- Minimal Vector Light -->
+<svg class="w-16 h-16" fill="none" viewbox="0 0 240 240">
+<path d="M70 72C52 86 44 112 52 134C60 154 82 166 100 150C108 143 112 132 108 118C104 104 90 98 80 94C72 90 68 80 74 74C76 72 79 71 82 72" stroke="#004883" stroke-linecap="round" stroke-width="12"></path>
+<path d="M170 72C188 86 196 112 188 134C180 154 158 166 140 150C132 143 128 132 132 118C136 104 150 98 160 94C168 90 172 80 166 74C164 72 161 71 158 72" stroke="#004883" stroke-linecap="round" stroke-width="12"></path>
+<path d="M120 78V146" stroke="#0060AC" stroke-linecap="round" stroke-width="6"></path>
+<path d="M120 144C111 144 104 151 104 160C104 172 120 190 120 190C120 190 136 172 136 160C136 151 129 144 120 144Z" fill="#0060AC"></path>
+<path d="M88 184C106 196 134 196 152 184" stroke="#0060AC" stroke-linecap="round" stroke-width="4"></path>
+</svg>
+<div class="mt-2 text-center text-[#07182D]">
+<span class="font-headline-sm text-[15px] font-bold block">Dr Younes Jeddine</span>
+<span class="font-label-sm text-[9px] text-[#0060AC] tracking-widest uppercase block">Chirurgien Urologue</span>
+</div>
+</div>
+<div class="mt-space-sm flex flex-col gap-1">
+<div class="flex items-center justify-between">
+<span class="font-title-md text-title-md text-on-surface font-semibold">VARIANTE 02 · CLINIQUE LIGHT</span>
+<span class="font-label-sm text-label-sm px-1.5 py-0.5 rounded bg-surface-container text-on-surface font-bold">PRINT</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Usage préférentiel : Ordonnances officielles, correspondances confraternelles, rapports anatomopathologiques.
+            </p>
+</div>
+</div>
+<!-- Variant 3: Monochrome / Gravure Instrumentale -->
+<div class="flex flex-col rounded-xl bg-surface-container p-space-md shadow-lg relative overflow-hidden group">
+<div class="h-44 rounded-lg bg-[#000000] flex flex-col items-center justify-center p-space-sm text-white">
+<svg class="w-16 h-16" fill="none" viewbox="0 0 240 240">
+<path d="M70 72C52 86 44 112 52 134C60 154 82 166 100 150C108 143 112 132 108 118C104 104 90 98 80 94C72 90 68 80 74 74C76 72 79 71 82 72" stroke="#FFFFFF" stroke-linecap="round" stroke-width="12"></path>
+<path d="M170 72C188 86 196 112 188 134C180 154 158 166 140 150C132 143 128 132 132 118C136 104 150 98 160 94C168 90 172 80 166 74C164 72 161 71 158 72" stroke="#FFFFFF" stroke-linecap="round" stroke-width="12"></path>
+<path d="M120 78V146" stroke="#FFFFFF" stroke-linecap="round" stroke-width="6"></path>
+<path d="M120 144C111 144 104 151 104 160C104 172 120 190 120 190C120 190 136 172 136 160C136 151 129 144 120 144Z" fill="#FFFFFF"></path>
+<path d="M88 184C106 196 134 196 152 184" stroke="#FFFFFF" stroke-linecap="round" stroke-width="4"></path>
+</svg>
+<div class="mt-2 text-center text-white">
+<span class="font-headline-sm text-[15px] font-bold block">Dr Younes Jeddine</span>
+<span class="font-label-sm text-[9px] text-gray-400 tracking-widest uppercase block">Chirurgien Urologue</span>
+</div>
+</div>
+<div class="mt-space-sm flex flex-col gap-1">
+<div class="flex items-center justify-between">
+<span class="font-title-md text-title-md text-on-surface font-semibold">VARIANTE 03 · MONOCHROME N&amp;B</span>
+<span class="font-label-sm text-label-sm px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-bold">GRAVURE</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Tampons officiels de l'Ordre des Médecins, gravure laser sur boîtes d'instruments et textiles opératoires.
+            </p>
+</div>
+</div>
+<!-- Variant 4: Favicon & App Icon Console -->
+<div class="flex flex-col rounded-xl bg-surface-container-low p-space-md shadow-lg relative overflow-hidden group">
+<div class="h-44 rounded-lg bg-surface-container-lowest flex items-center justify-center p-space-sm relative">
+<div class="w-24 h-24 rounded-2xl bg-surface-container-high flex items-center justify-center shadow-[0_0_24px_rgba(32,199,232,0.25)] relative">
+<svg class="w-14 h-14" fill="none" viewbox="0 0 240 240">
+<path d="M70 72C52 86 44 112 52 134C60 154 82 166 100 150C108 143 112 132 108 118C104 104 90 98 80 94C72 90 68 80 74 74C76 72 79 71 82 72" stroke="#FFFFFF" stroke-linecap="round" stroke-width="12"></path>
+<path d="M170 72C188 86 196 112 188 134C180 154 158 166 140 150C132 143 128 132 132 118C136 104 150 98 160 94C168 90 172 80 166 74C164 72 161 71 158 72" stroke="#B9C8D8" stroke-linecap="round" stroke-width="12"></path>
+<path d="M120 78V146" stroke="#20C7E8" stroke-linecap="round" stroke-width="6"></path>
+<path d="M120 144C111 144 104 151 104 160C104 172 120 190 120 190C120 190 136 172 136 160C136 151 129 144 120 144Z" fill="#20C7E8"></path>
+</svg>
+<div class="absolute -bottom-1 -right-1 w-4 h-4 rounded-full bg-primary flex items-center justify-center text-[10px] text-on-primary font-bold">
+                ✓
+              </div>
+</div>
+</div>
+<div class="mt-space-sm flex flex-col gap-1">
+<div class="flex items-center justify-between">
+<span class="font-title-md text-title-md text-on-surface font-semibold">VARIANTE 04 · APP ICON &amp; HUD</span>
+<span class="font-label-sm text-label-sm px-1.5 py-0.5 rounded bg-primary-container text-on-primary-container font-bold">MOBILE</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Application Patient Portal, raccourcis urgence colique néphrétique et avatar des réseaux chirurgicaux.
+            </p>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. Section C — Signature Typographique Bilingue Verbatim -->
+<section class="flex flex-col gap-space-lg">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="h-6 w-1 rounded-full bg-primary"></span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">
+            03. Signature Typographique Bilingue Verbatim
+          </h2>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">
+          Système Équilibré Latin &amp; Noto Sans Arabic
+        </span>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<!-- Exact Specimen Display Card -->
+<div class="lg:col-span-8 p-space-lg rounded-xl bg-surface-container flex flex-col gap-space-md shadow-lg">
+<div class="flex items-center justify-between border-b-0 pb-space-xs text-on-surface-variant font-label-sm text-label-sm">
+<span>SPÉCIMEN DU BLOC TITRE OFFICIEL</span>
+<span class="text-primary font-bold">RATIO D'ÉCHELLE 1:1</span>
+</div>
+<!-- The Complete Lockup In Isolation -->
+<div class="p-space-lg rounded-xl bg-surface-container-lowest flex flex-col items-center justify-center gap-space-sm text-center relative overflow-hidden py-10">
+<!-- Clear Space Guide Lines (Subtle Cyan Indicators) -->
+<div class="absolute inset-x-8 top-4 h-[1px] bg-primary/20"></div>
+<div class="absolute inset-x-8 bottom-4 h-[1px] bg-primary/20"></div>
+<div class="absolute inset-y-4 left-8 w-[1px] bg-primary/20"></div>
+<div class="absolute inset-y-4 right-8 w-[1px] bg-primary/20"></div>
+<span class="absolute top-1.5 right-10 text-[9px] font-label-sm text-primary/60 tracking-widest">ZONE D'EXCLUSION: 1X (X = HAUTEUR DU SYMBOLE)</span>
+<!-- Nom Français -->
+<span class="font-headline-lg text-headline-lg text-on-surface font-bold tracking-tight">
+              Dr Younes Jeddine
+            </span>
+<!-- Spécialité Française avec Filets Cyan Verbatim -->
+<div class="flex items-center justify-center gap-space-sm text-primary">
+<span class="h-[2px] w-10 sm:w-16 bg-primary rounded-full"></span>
+<span class="font-label-lg text-label-lg tracking-[0.25em] font-semibold uppercase">
+                Chirurgien Urologue
+              </span>
+<span class="h-[2px] w-10 sm:w-16 bg-primary rounded-full"></span>
+</div>
+<!-- Calligraphie & Typographie Arabe Verbatim -->
+<div class="flex flex-col items-center mt-space-sm" dir="rtl">
+<span class="text-[34px] sm:text-[40px] font-bold text-on-surface leading-tight tracking-normal">
+                د. يونس جدين
+              </span>
+<span class="text-[19px] sm:text-[22px] font-medium text-on-surface-variant tracking-wide">
+                جراح المسالك البولية
+              </span>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md pt-space-xs">
+<div class="p-space-sm rounded-lg bg-surface-container-high flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-primary font-bold">CARACTÈRE LATIN : SPACE GROTESK</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Typographie géométrique à chasse calibrée. Utilisée en graisse 700 Bold pour le patronyme et 600 SemiBold pour la spécialité.
+              </p>
+</div>
+<div class="p-space-sm rounded-lg bg-surface-container-high flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-primary font-bold">CARACTÈRE ARABE : NOTO SANS ARABIC</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Tracé harmonieux respectant la calligraphie naskh institutionnelle avec modernisme optique et lisibilité immédiate.
+              </p>
+</div>
+</div>
+</div>
+<!-- Metric Rules Specs -->
+<div class="lg:col-span-4 p-space-lg rounded-xl bg-surface-container-low flex flex-col justify-between gap-space-md shadow-md">
+<div class="flex flex-col gap-space-sm">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-widest">Règles Déontologiques</span>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Protocole de Mention</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Toute reproduction publique du bloc-marque doit impérativement associer le patronyme chirurgical à la qualification légale « Chirurgien urologue » / « جراح المسالك البولية », conformément aux arrêtés du Conseil National de l'Ordre des Médecins.
+            </p>
+</div>
+<div class="flex flex-col gap-space-xs pt-space-md">
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm py-1">
+<span>Hauteur minimale symbole :</span>
+<span class="text-primary font-semibold">18 mm (print) / 48 px (web)</span>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm py-1">
+<span>Écartement nom / spécialité :</span>
+<span class="text-primary font-semibold">8 pt fixe</span>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm py-1">
+<span>Graisse du filet latéral :</span>
+<span class="text-primary font-semibold">2 pt (Solid Cyan #20C7E8)</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. Section D — Palette Chromatique Officielle & Tokens -->
+<section class="flex flex-col gap-space-lg">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="h-6 w-1 rounded-full bg-primary"></span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">
+            04. Palette Chromatique Officielle &amp; Color Tokens
+          </h2>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">
+          Formulation Numérique &amp; Print
+        </span>
+</div>
+<!-- Color Swatches Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-space-md">
+<!-- Color 1: Midnight Navy -->
+<div class="flex flex-col rounded-xl overflow-hidden bg-surface-container shadow-md">
+<div class="h-28 bg-[#07182D] relative p-space-sm flex items-end">
+<span class="font-label-sm text-label-sm text-white font-bold px-2 py-0.5 rounded bg-black/40">60% DOMINANTE</span>
+</div>
+<div class="p-space-sm flex flex-col gap-0.5">
+<span class="font-title-md text-[15px] font-bold text-on-surface">Midnight Navy</span>
+<span class="font-label-sm text-label-sm text-primary">#07182D</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant">RGB: 7, 24, 45</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant">CMJN: 84, 47, 0, 82</span>
+</div>
+</div>
+<!-- Color 2: Electric Cyan -->
+<div class="flex flex-col rounded-xl overflow-hidden bg-surface-container shadow-md">
+<div class="h-28 bg-[#20C7E8] relative p-space-sm flex items-end">
+<span class="font-label-sm text-label-sm text-[#07182D] font-bold px-2 py-0.5 rounded bg-white/60">10% ACCENT</span>
+</div>
+<div class="p-space-sm flex flex-col gap-0.5">
+<span class="font-title-md text-[15px] font-bold text-on-surface">Electric Cyan</span>
+<span class="font-label-sm text-label-sm text-primary">#20C7E8</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant">RGB: 32, 199, 232</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant">CMJN: 86, 14, 0, 9</span>
+</div>
+</div>
+<!-- Color 3: Medical Blue -->
+<div class="flex flex-col rounded-xl overflow-hidden bg-surface-container shadow-md">
+<div class="h-28 bg-[#1266B3] relative p-space-sm flex items-end">
+<span class="font-label-sm text-label-sm text-white font-bold px-2 py-0.5 rounded bg-black/40">20% PRIMAIRE</span>
+</div>
+<div class="p-space-sm flex flex-col gap-0.5">
+<span class="font-title-md text-[15px] font-bold text-on-surface">Medical Blue</span>
+<span class="font-label-sm text-label-sm text-primary">#1266B3</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant">RGB: 18, 102, 179</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant">CMJN: 90, 43, 0, 30</span>
+</div>
+</div>
+<!-- Color 4: Ice White -->
+<div class="flex flex-col rounded-xl overflow-hidden bg-surface-container shadow-md">
+<div class="h-28 bg-[#F4F8FC] relative p-space-sm flex items-end">
+<span class="font-label-sm text-label-sm text-[#07182D] font-bold px-2 py-0.5 rounded bg-black/10">10% CLINICAL</span>
+</div>
+<div class="p-space-sm flex flex-col gap-0.5">
+<span class="font-title-md text-[15px] font-bold text-on-surface">Ice White</span>
+<span class="font-label-sm text-label-sm text-primary">#F4F8FC</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant">RGB: 244, 248, 252</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant">CMJN: 3, 2, 0, 1</span>
+</div>
+</div>
+<!-- Color 5: Graphite -->
+<div class="flex flex-col rounded-xl overflow-hidden bg-surface-container shadow-md">
+<div class="h-28 bg-[#263547] relative p-space-sm flex items-end">
+<span class="font-label-sm text-label-sm text-white font-bold px-2 py-0.5 rounded bg-black/40">FONTE TITRES</span>
+</div>
+<div class="p-space-sm flex flex-col gap-0.5">
+<span class="font-title-md text-[15px] font-bold text-on-surface">Graphite</span>
+<span class="font-label-sm text-label-sm text-primary">#263547</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant">RGB: 38, 53, 71</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant">CMJN: 46, 25, 0, 72</span>
+</div>
+</div>
+<!-- Color 6: Silver Chrome -->
+<div class="flex flex-col rounded-xl overflow-hidden bg-surface-container shadow-md">
+<div class="h-28 bg-[#B9C8D8] relative p-space-sm flex items-end">
+<span class="font-label-sm text-label-sm text-[#07182D] font-bold px-2 py-0.5 rounded bg-white/40">MÉTALLIQUE 3D</span>
+</div>
+<div class="p-space-sm flex flex-col gap-0.5">
+<span class="font-title-md text-[15px] font-bold text-on-surface">Silver Chrome</span>
+<span class="font-label-sm text-label-sm text-primary">#B9C8D8</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant">RGB: 185, 200, 216</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant">CMJN: 14, 7, 0, 15</span>
+</div>
+</div>
+</div>
+</section>
+<!-- 6. Section E — Applications Papeterie & Stationnery Réelle -->
+<section class="flex flex-col gap-space-lg">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="h-6 w-1 rounded-full bg-primary"></span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">
+            05. Papeterie Clinique Réelle &amp; Éléments Fidélisés
+          </h2>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">
+          Cartes de Visite &amp; En-Tête d'Ordonnance
+        </span>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-stretch">
+<!-- Carte de Visite Mockup Interactive (Recto & Verso) -->
+<div class="lg:col-span-7 flex flex-col gap-space-md">
+<div class="p-space-lg rounded-xl bg-surface-container-low flex flex-col gap-space-md shadow-lg">
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span class="text-primary font-bold">CARTE PROFESSIONNELLE (FORMAT 85 × 55 MM)</span>
+<span>FINITION PELLICULAGE SOFT-TOUCH &amp; VERNIS SÉLECTIF 3D</span>
+</div>
+<!-- Face 1: Recto Sombre -->
+<div class="relative w-full rounded-xl bg-gradient-to-br from-[#07182D] via-[#092240] to-[#040f1d] p-space-lg shadow-2xl overflow-hidden flex flex-col justify-between min-h-[220px]">
+<!-- Filigrane Anatomique Rénal en arrière-plan -->
+<div class="absolute -right-6 -bottom-10 opacity-20 pointer-events-none w-56 h-56">
+<svg class="w-full h-full text-primary" fill="none" viewbox="0 0 240 240">
+<path d="M70 72C52 86 44 112 52 134C60 154 82 166 100 150C108 143 112 132 108 118C104 104 90 98 80 94C72 90 68 80 74 74C76 72 79 71 82 72" stroke="currentColor" stroke-width="8"></path>
+<path d="M170 72C188 86 196 112 188 134C180 154 158 166 140 150C132 143 128 132 132 118C136 104 150 98 160 94C168 90 172 80 166 74C164 72 161 71 158 72" stroke="currentColor" stroke-width="8"></path>
+</svg>
+</div>
+<div class="flex items-center justify-between relative z-10">
+<div class="flex items-center gap-space-sm">
+<!-- Logo Icon -->
+<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center shadow-[0_0_12px_rgba(32,199,232,0.3)]">
+<span class="material-symbols-outlined text-primary text-[28px]">medical_services</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">Dr Younes Jeddine</span>
+<span class="font-label-sm text-label-sm text-primary tracking-widest uppercase">— Chirurgien urologue —</span>
+</div>
+</div>
+<div class="text-right" dir="rtl">
+<span class="text-headline-sm font-bold text-on-surface block">د. يونس جدين</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant block">جراح المسالك البولية</span>
+</div>
+</div>
+<div class="relative z-10 flex items-end justify-between pt-space-md">
+<span class="font-label-sm text-label-sm text-on-surface-variant tracking-wider uppercase">CABINET D'UROLOGIE &amp; ANDROLOGIE</span>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-primary/20 text-primary">RECTO SOMBRE ÉTAPE</span>
+</div>
+</div>
+<!-- Face 2: Verso Clair -->
+<div class="relative w-full rounded-xl bg-[#F4F8FC] p-space-lg shadow-xl overflow-hidden flex flex-col justify-between min-h-[220px] text-[#07182D]">
+<div class="flex items-start justify-between">
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm font-bold text-[#07182D]">Cabinet de Chirurgie</span>
+<span class="font-body-sm text-body-sm text-[#0060AC] font-semibold">Endo-urologie · Calculs Laser · Santé Masculine</span>
+</div>
+<div class="w-10 h-10 rounded-full bg-[#1266B3]/10 flex items-center justify-center text-[#1266B3]">
+<span class="material-symbols-outlined text-[24px]">vital_signs</span>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-sm py-space-sm">
+<div class="flex items-center gap-space-xs text-[13px] text-[#263547]">
+<span class="material-symbols-outlined text-[#1266B3] text-[18px]">location_on</span>
+<span>Kénitra, Maroc</span>
+</div>
+<div class="flex items-center gap-space-xs text-[13px] text-[#263547]">
+<span class="material-symbols-outlined text-[#1266B3] text-[18px]">call</span>
+<span>+212 6 12 34 56 78</span>
+</div>
+<div class="flex items-center gap-space-xs text-[13px] text-[#263547]">
+<span class="material-symbols-outlined text-[#1266B3] text-[18px]">mail</span>
+<span>contact@dr-jeddine.ma</span>
+</div>
+<div class="flex items-center gap-space-xs text-[13px] text-[#263547]">
+<span class="material-symbols-outlined text-[#1266B3] text-[18px]">language</span>
+<span>www.dr-jeddine.ma</span>
+</div>
+</div>
+<div class="flex items-center justify-between pt-space-xs border-t-0 text-[11px] text-[#263547]/70">
+<span>Agrément CNOPS · CNSS · Assurances</span>
+<span class="font-bold text-[#1266B3]">VERSO CLAIR COORDONNÉES</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Stylized A4 Prescription Header Sheet -->
+<div class="lg:col-span-5 flex flex-col justify-between">
+<div class="p-space-lg rounded-xl bg-[#F4F8FC] text-[#07182D] shadow-2xl flex flex-col justify-between h-full relative overflow-hidden">
+<!-- Discreet Watermark in center of prescription sheet -->
+<div class="absolute inset-0 flex items-center justify-center opacity-5 pointer-events-none">
+<span class="material-symbols-outlined text-[280px] text-[#0060AC]">medical_services</span>
+</div>
+<div class="flex flex-col gap-space-md relative z-10">
+<!-- Prescription Header Block -->
+<div class="flex items-start justify-between pb-space-sm">
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm font-bold text-[#07182D]">Dr Younes JEDDINE</span>
+<span class="font-label-sm text-label-sm font-semibold text-[#0060AC] tracking-wider uppercase">Chirurgien Urologue &amp; Andrologue</span>
+<span class="font-body-sm text-[11px] text-[#263547] mt-1">Ancien Praticien Hospitalier des Hôpitaux Universitaires</span>
+<span class="font-body-sm text-[11px] text-[#263547]">Membre AFU / EAU · CNOM N° 12480</span>
+</div>
+<div class="text-right flex flex-col" dir="rtl">
+<span class="text-[17px] font-bold text-[#07182D]">د. يونس جدين</span>
+<span class="text-[12px] font-semibold text-[#0060AC]">جراح المسالك البولية</span>
+<span class="text-[10px] text-[#263547] mt-1">أمراض وجراحة الكلى، المسالك البولية، والذكورة</span>
+</div>
+</div>
+<div class="h-[2px] w-full bg-gradient-to-r from-[#1266B3] via-[#20C7E8] to-[#1266B3]"></div>
+<!-- Prescription Body Mockup -->
+<div class="py-space-md flex flex-col gap-space-sm">
+<div class="flex justify-between text-body-sm text-[#263547]">
+<span>Kénitra, le : ____ / ____ / 2025</span>
+<span>Nom du Patient : _____________________</span>
+</div>
+<div class="mt-space-md flex flex-col gap-space-xs text-on-surface-variant opacity-40 italic font-body-sm">
+<p>Rx — Ordonnance médicale déontologique sécurisée.</p>
+<p>1. Ciprofloxacine 500mg — 1 cp matin et soir (5 jours)</p>
+<p>2. Phloroglucinol 80mg — en cas de spasme colique</p>
+<p>3. Contrôle échographique des voies urinaires sous 15 jours</p>
+</div>
+</div>
+</div>
+<!-- Prescription Footer Block -->
+<div class="pt-space-md relative z-10 flex flex-col items-center text-center gap-0.5 text-[11px] text-[#263547]">
+<span class="font-semibold text-[#0060AC]">Cabinet Médical et Chirurgical Spécialisé</span>
+<span>45 Avenue Mohammed V, Kénitra · Tél Urgences Clinique 24/7 : +212 5 37 36 XX XX</span>
+<span class="text-[10px] opacity-75">Document officiel conforme à la déontologie médicale marocaine</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 7. Section F — Galerie d'Enseigne 3D & Praticien en Situation -->
+<section class="flex flex-col gap-space-lg">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="h-6 w-1 rounded-full bg-primary"></span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">
+            06. Enseigne Architecturale 3D &amp; Praticien en Situation
+          </h2>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">
+          Incarnation Physique &amp; Haute Technicité
+        </span>
+</div>
+<!-- Main Facade Showcase (Image 36 equivalent from document) -->
+<div class="rounded-xl overflow-hidden bg-surface-container relative shadow-2xl">
+<div class="grid grid-cols-1 lg:grid-cols-12 items-stretch">
+<div class="lg:col-span-8 relative min-h-[380px] bg-surface-container-lowest">
+<div class="w-full h-full bg-cover bg-center min-h-[380px]" data-alt="Modern architectural exterior facade of Dr Younes Jeddine clinic in Kenitra on dark graphite granite wall, featuring huge illuminated 3D chrome metallic emblem logo glowing with cyan LED backlight, bold letters Dr Younes Jeddine Chirurgien urologue with Arabic translation, soft downlight spots, ultra high resolution realistic photo." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuChXr8Gq1E2MkHI4cKge4IjUOBqkoGcwBVDnhDTi8WALrSSI0GaJtshjLOfVOOKdb3SsSS9YuZ1xxj6H2N2ExOPAX8K3BrW5KucFV2rHWpWLYRvbTslr3XkThABT2XlHvPuZTiQw_ZA2lzDYRz74hEbZZ_RK7rISTpeAYHHvzbvJzowr56-HI91Y_a4XuDpsx9mE2jECSYLnXbri_CgLmf-OJRT5TkQyjvfykYnEHEe')"></div>
+</div>
+<div class="lg:col-span-4 p-space-lg flex flex-col justify-between bg-surface-container-high">
+<div class="flex flex-col gap-space-sm">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-widest">Signalétique Urbaine Kénitra</span>
+<h3 class="font-headline-md text-headline-md text-on-surface">Enseigne Murale en Granit Graphite &amp; Acier Inox</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Lettrage découpé au laser avec double rétro-éclairage LED IP67 4500K et halo cyan périmétrique. Finition thermo-laquée résistant aux embruns atlantiques de Kénitra.
+              </p>
+</div>
+<div class="flex flex-col gap-space-xs pt-space-md">
+<div class="flex items-center gap-space-xs text-primary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[18px]">tungsten</span>
+<span>ÉCLAIRAGE AUTOMATISÉ CRÉPUSCULAIRE</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Intégration façade BBC conforme aux normes architecturales</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Human Trio In-Action Grid (With Provided Images: 4, 5, 6) -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Photo 1: Bloc Opératoire (IMAGE_4) -->
+<div class="flex flex-col rounded-xl overflow-hidden bg-surface-container shadow-lg group">
+<div class="relative h-80 overflow-hidden bg-surface-container-lowest">
+<img alt="Chirurgien au bloc opératoire stérile avec scialytique" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCLIE18r3Tj7PGpzOV04mRQtjnlVUV6w0y8ubmO8ghsJdrxSjqJS6MtvBY_7HFWLBdq_I8eRGpppu9WN652V924RAgGULBRrFIODbnIPS5b1wLLwe8VXqm9MVf7wIqlCHSS-CBnUsFqUlbS0sgInc-9ctcl-DXi9BuUI5FZO5Rv74ZVxLKgUNhsf-BlL2nYnp5QW4o5i1DDD2CS4miOVqpBj5lX8pS4nLfBtH7q09GvKDt7VbFuufXyoQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent opacity-80"></div>
+<span class="absolute top-space-sm left-space-sm px-space-sm py-0.5 rounded bg-surface/80 backdrop-blur-md text-primary font-label-sm text-label-sm uppercase tracking-wider">
+              Haute Technicité · Bloc
+            </span>
+</div>
+<div class="p-space-md flex flex-col gap-1">
+<span class="font-title-md text-title-md text-on-surface font-semibold">Chirurgie Mini-Invasive &amp; Laser</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Interventions d'urétéroscopie souple, néphrolithotomie percutanée et robotique avancée en milieu stérile d'excellence.
+            </p>
+</div>
+</div>
+<!-- Photo 2: Portrait Cabinet (IMAGE_5) -->
+<div class="flex flex-col rounded-xl overflow-hidden bg-surface-container shadow-lg group">
+<div class="relative h-80 overflow-hidden bg-surface-container-lowest">
+<img alt="Portrait professionnel du Dr Younes Jeddine au cabinet" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBB5dymXrMoy_qw-jgvpNgHSX9dzQsM15iKHDY5LiFYahdHlb_SyTkcWPf3ZcJeXa4kLdgXSGlMZxBj-7d8z113TGmazc6jcjMrX0WGAxdkALr1-lUZj3pmbqMOKlWxtWHB8UrNSMJuoVB7petnDensEGkkWVSLUH4U_L8z9XSUgmK0-HSvKdkDAirY-yliD1eCT3NdQAOsLb70ml3umapjQT55_U0lq6yHvO8yp8e9TrskqnBO-fZMvw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent opacity-80"></div>
+<span class="absolute top-space-sm left-space-sm px-space-sm py-0.5 rounded bg-surface/80 backdrop-blur-md text-primary font-label-sm text-label-sm uppercase tracking-wider">
+              Incarnation Humaine
+            </span>
+</div>
+<div class="p-space-md flex flex-col gap-1">
+<span class="font-title-md text-title-md text-on-surface font-semibold">Dr Younes Jeddine · Fondateur</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Chirurgien Urologue &amp; Andrologue qualifié, alliant rigueur académique internationale et écoute empathique de proximité.
+            </p>
+</div>
+</div>
+<!-- Photo 3: Consultation & Pédagogie (IMAGE_6) -->
+<div class="flex flex-col rounded-xl overflow-hidden bg-surface-container shadow-lg group">
+<div class="relative h-80 overflow-hidden bg-surface-container-lowest">
+<img alt="Médecin écrivant et expliquant les soins dans un cabinet médical" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCA70ebK_ujeJUypmxfHnjF5u0sw81QahBGgDTzWpbH2_Ubu-TPMS3GOV4l-jDSvilUZuuHC3ykDxL1fYpY3ANMb4sgI0AePsSSPFRiaEYiJLhFnKjPC5-6d2qwZzfZ_-AWDr-GUMK985-8oLU_vXTc7419vlR7wcWMgdgs5pkSribvHgXMAI8RX81-VKKuVHTGzKrvRHM6FuzimsBlv8q-90ID4oUONgVCvsFh95loU8PSUM_dPyUXkA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent opacity-80"></div>
+<span class="absolute top-space-sm left-space-sm px-space-sm py-0.5 rounded bg-surface/80 backdrop-blur-md text-primary font-label-sm text-label-sm uppercase tracking-wider">
+              Écoute &amp; Pédagogie
+            </span>
+</div>
+<div class="p-space-md flex flex-col gap-1">
+<span class="font-title-md text-title-md text-on-surface font-semibold">Consultation &amp; Suivi Sur-Mesure</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Explication transparente des protocoles thérapeutiques grâce aux modèles 3D interactifs et aux bilans personnalisés.
+            </p>
+</div>
+</div>
+</div>
+</section>
+<!-- 8. Signature de Marque & Footer de la Planche DA -->
+<section class="mt-space-lg rounded-2xl bg-gradient-to-r from-surface-container-lowest via-surface-container to-surface-container-low p-space-xl flex flex-col items-center justify-center text-center gap-space-md shadow-2xl relative overflow-hidden">
+<!-- Glow ambient background -->
+<div class="absolute w-96 h-32 bg-primary/20 blur-3xl rounded-full pointer-events-none"></div>
+<div class="flex items-center gap-space-sm text-primary">
+<span class="h-1 w-12 bg-primary rounded-full"></span>
+<span class="material-symbols-outlined text-[24px]">verified_user</span>
+<span class="h-1 w-12 bg-primary rounded-full"></span>
+</div>
+<div class="flex flex-col gap-space-xs z-10">
+<h3 class="font-headline-lg text-headline-lg text-on-surface font-bold tracking-tight">
+          Expertise. Innovation. Bien-être.
+        </h3>
+<p class="text-[20px] font-semibold text-primary font-title-md" dir="rtl">
+          خبرة. ابتكار. رعاية.
+        </p>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant max-w-2xl z-10">
+        L'ensemble des actifs visuels, emblèmes, typographies et formulations chromatiques de ce document constituent la charte officielle déposée du Cabinet du Dr Younes Jeddine. Toute reproduction sans agrément préalable est interdite.
+      </p>
+<div class="flex flex-wrap items-center justify-center gap-space-md pt-space-sm text-on-surface-variant font-label-sm text-label-sm z-10">
+<span>© 2025 Cabinet Dr Younes Jeddine</span>
+<span>·</span>
+<span>Conseil National de l'Ordre des Médecins N° 12480</span>
+<span>·</span>
+<span>Kénitra, Maroc</span>
+<span>·</span>
+<span class="text-primary font-bold">STATUS : SYSTÈME DÉPLOYÉ &amp; VERROUILLÉ</span>
+</div>
+</section>
+</div>
+</div></main><footer class="w-full bg-surface-container-lowest text-on-surface pt-space-xl pb-space-lg shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="w-full px-margin flex flex-col gap-space-xl"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter"><div class="flex flex-col gap-space-md"><div class="flex items-center gap-space-sm"><div class="h-8 w-8 rounded-lg bg-surface-container-high flex items-center justify-center text-primary"><span class="material-symbols-outlined text-[20px]">vital_signs</span></div><span class="font-headline-sm text-headline-sm text-primary font-bold">Dr Younes Jeddin</span></div><p class="font-body-sm text-body-sm text-on-surface-variant">Chirurgien Urologue &amp; Andrologue qualifié. Ancien Interne et Praticien Hospitalier des Hôpitaux Universitaires. Pôle d'excellence en endo-urologie, chirurgie mini-invasive du rein, lithiases urinaires et santé reproductive masculine.</p><div class="flex flex-col gap-space-xs"><span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Accréditations Officielles</span><div class="flex flex-wrap gap-space-xs"><span class="font-label-sm text-label-sm px-space-sm py-0.5 rounded bg-surface-container text-on-surface-variant">CNOM N° 12480</span><span class="font-label-sm text-label-sm px-space-sm py-0.5 rounded bg-surface-container text-on-surface-variant">Société Marocaine d'Urologie</span><span class="font-label-sm text-label-sm px-space-sm py-0.5 rounded bg-surface-container text-on-surface-variant">AFU / EAU</span></div></div></div><div class="flex flex-col gap-space-md"><span class="font-headline-sm text-headline-sm text-on-surface font-semibold">Spécialités Chirurgicales</span><div class="flex flex-col gap-space-xs"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="calculs-urinaires-laser" href="#">Lithiase Urinaire &amp; Urétéroscopie Laser</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="chirurgie-prostate" href="#">Adénome &amp; Cancer de la Prostate (Laser / Mini-invasif)</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="andrologie-fertilite" href="#">Andrologie, Troubles de l'Érection &amp; Fertilité Masculine</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="urologie-femme" href="#">Incontinence Urinaire &amp; Prolapsus Féminin</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="chirurgie-cancérologique-urologique" href="#">Oncologie Urologique (Rein, Vessie, Testicule)</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="atlas-3d" href="#">Consultation Interactive Atlas 3D</a></div></div><div class="flex flex-col gap-space-md"><span class="font-headline-sm text-headline-sm text-on-surface font-semibold">Urgences &amp; Garde Kénitra</span><div class="p-space-md rounded-xl bg-surface-container-low flex flex-col gap-space-sm"><div class="flex items-center gap-space-xs text-error"><span class="material-symbols-outlined text-[20px]">emergency</span><span class="font-label-md text-label-md font-bold uppercase tracking-wider">Colique Néphrétique Aiguë</span></div><p class="font-body-sm text-body-sm text-on-surface-variant">Douleur rénale intense, blocage mictionnel ou hématurie soudaine. Prise en charge hospitalière prioritaire 24/7.</p><a class="inline-flex items-center justify-center px-space-md py-2 rounded-lg bg-surface-container-high text-primary hover:bg-surface-container-highest hover:text-on-surface font-label-md text-label-md transition-colors" data-path="urgences-colique-nephretique" href="#">Ligne Urgences Clinique</a></div><div class="flex flex-col gap-space-xs"><span class="font-body-sm text-body-sm text-on-surface-variant">Cabinet: 45 Avenue Mohammed V, Kénitra</span><span class="font-body-sm text-body-sm text-on-surface-variant">Tél Cabinet: +212 5 37 36 XX XX</span><span class="font-body-sm text-body-sm text-on-surface-variant">Secrétariat: Lundi - Vendredi (09h00 - 18h30)</span></div></div><div class="flex flex-col gap-space-md"><span class="font-headline-sm text-headline-sm text-on-surface font-semibold">Cadre Déontologique &amp; Accès</span><p class="font-body-sm text-body-sm text-on-surface-variant">Ce site respecte strictement les recommandations du Conseil National de l'Ordre des Médecins du Maroc. Il a pour vocation exclusive l'information médicale scientifique des patients et ne remplace pas une consultation médicale directe.</p><div class="flex flex-col gap-space-xs"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="honoraires-et-prise-en-charge" href="#">Conventions CNOPS, CNSS, Assurances</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="mentions-legales" href="#">Mentions Légales &amp; Charte Déontologique</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="confidentialite-donnees" href="#">Protection des Données Médicales CNDP</a></div></div></div><div class="flex flex-col sm:flex-row items-center justify-between gap-space-md pt-space-lg text-on-surface-variant"><span class="font-body-sm text-body-sm">© 2025 Cabinet de Chirurgie Urologique &amp; Andrologie - Dr Younes Jeddin. Tous droits réservés.</span><div class="flex items-center gap-space-md font-label-sm text-label-sm"><a class="hover:text-primary transition-colors" data-path="mentions-legales" href="#">Ordre des Médecins</a><span class="text-outline-variant">•</span><a class="hover:text-primary transition-colors" data-path="confidentialite-donnees" href="#">Confidentialité CNDP</a><span class="text-outline-variant">•</span><a class="hover:text-primary transition-colors" data-path="cabinet-et-contact" href="#">Accès Cabinet Kénitra</a></div></div></div></footer></body></html>

@@ -1,0 +1,6 @@
+{
+  "name": "Cabinet Dr Younes Jeddin — Urologie & Andrologie",
+  "description": "Portail clinique du Dr Younes Jeddin, Chirurgien Urologue & Andrologue à Kénitra : Adénome de la Prostate Laser HoLEP, Andrologie confidentielle, Télé-orientation imagerie et Charte Visuelle.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

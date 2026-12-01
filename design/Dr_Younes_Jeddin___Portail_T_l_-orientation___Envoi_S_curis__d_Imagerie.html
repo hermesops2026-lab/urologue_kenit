@@ -1,0 +1,786 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="fr"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300..800;1,300..800&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "on-tertiary-container": "#940014",
+          "inverse-surface": "#d4e3ff",
+          "surface-container-highest": "#26354c",
+          "surface-container-lowest": "#000e23",
+          "tertiary-container": "#ff9b94",
+          "tertiary-fixed": "#ffdad7",
+          "surface-container-low": "#0b1c31",
+          "on-primary-container": "#004f5e",
+          "on-tertiary-fixed": "#410004",
+          "on-secondary-container": "#c3daff",
+          "surface-container-high": "#1b2b40",
+          "on-primary-fixed-variant": "#004e5d",
+          "on-secondary": "#00315d",
+          "on-error-container": "#ffdad6",
+          "secondary": "#a4c9ff",
+          "surface-container": "#102035",
+          "on-secondary-fixed-variant": "#004883",
+          "on-surface": "#d4e3ff",
+          "error-container": "#93000a",
+          "inverse-on-surface": "#223147",
+          "on-primary": "#003640",
+          "primary-container": "#20c7e8",
+          "tertiary": "#ffc3bf",
+          "background": "#031429",
+          "primary-fixed": "#adecff",
+          "inverse-primary": "#00687a",
+          "outline": "#869397",
+          "on-error": "#690005",
+          "primary": "#6ce1ff",
+          "on-primary-fixed": "#001f26",
+          "on-surface-variant": "#bbc9cd",
+          "surface-bright": "#2b3a50",
+          "on-tertiary-fixed-variant": "#930013",
+          "surface-tint": "#40d7f9",
+          "surface-variant": "#26354c",
+          "on-tertiary": "#68000a",
+          "on-secondary-fixed": "#001c39",
+          "error": "#ffb4ab",
+          "secondary-fixed": "#d4e3ff",
+          "surface-dim": "#031429",
+          "surface": "#031429",
+          "secondary-container": "#0060ac",
+          "primary-fixed-dim": "#40d7f9",
+          "tertiary-fixed-dim": "#ffb3ad",
+          "secondary-fixed-dim": "#a4c9ff",
+          "on-background": "#d4e3ff",
+          "outline-variant": "#3c494d"
+        },
+        "borderRadius": {
+          "DEFAULT": "0.25rem",
+          "lg": "0.5rem",
+          "xl": "0.75rem",
+          "full": "9999px"
+        },
+        "spacing": {
+          "space-xl": "2.5rem",
+          "margin": "2rem",
+          "space-xs": "0.25rem",
+          "margin-mobile": "1rem",
+          "space-sm": "0.5rem",
+          "space-md": "1rem",
+          "space-lg": "1.5rem",
+          "gutter-sm": "1rem",
+          "gutter": "1.5rem"
+        },
+        "fontFamily": {
+          "title-md": [
+            "Plus Jakarta Sans"
+          ],
+          "body-md": [
+            "Plus Jakarta Sans"
+          ],
+          "body-sm": [
+            "Plus Jakarta Sans"
+          ],
+          "headline-sm": [
+            "Space Grotesk"
+          ],
+          "label-sm": [
+            "Space Grotesk"
+          ],
+          "label-md": [
+            "Space Grotesk"
+          ],
+          "display-lg": [
+            "Space Grotesk"
+          ],
+          "body-lg": [
+            "Plus Jakarta Sans"
+          ],
+          "headline-lg-mobile": [
+            "Space Grotesk"
+          ],
+          "headline-lg": [
+            "Space Grotesk"
+          ],
+          "display-lg-mobile": [
+            "Space Grotesk"
+          ],
+          "label-lg": [
+            "Space Grotesk"
+          ],
+          "headline-md": [
+            "Space Grotesk"
+          ]
+        },
+        "fontSize": {
+          "title-md": [
+            "18px",
+            {
+              "lineHeight": "26px",
+              "fontWeight": "600"
+            }
+          ],
+          "body-md": [
+            "14px",
+            {
+              "lineHeight": "22px",
+              "fontWeight": "400"
+            }
+          ],
+          "body-sm": [
+            "12px",
+            {
+              "lineHeight": "18px",
+              "fontWeight": "400"
+            }
+          ],
+          "headline-sm": [
+            "20px",
+            {
+              "lineHeight": "28px",
+              "fontWeight": "600"
+            }
+          ],
+          "label-sm": [
+            "10px",
+            {
+              "lineHeight": "14px",
+              "letterSpacing": "0.08em",
+              "fontWeight": "500"
+            }
+          ],
+          "label-md": [
+            "12px",
+            {
+              "lineHeight": "16px",
+              "letterSpacing": "0.06em",
+              "fontWeight": "500"
+            }
+          ],
+          "display-lg": [
+            "56px",
+            {
+              "lineHeight": "64px",
+              "letterSpacing": "-0.02em",
+              "fontWeight": "700"
+            }
+          ],
+          "body-lg": [
+            "16px",
+            {
+              "lineHeight": "26px",
+              "fontWeight": "400"
+            }
+          ],
+          "headline-lg-mobile": [
+            "26px",
+            {
+              "lineHeight": "34px",
+              "fontWeight": "600"
+            }
+          ],
+          "headline-lg": [
+            "32px",
+            {
+              "lineHeight": "40px",
+              "letterSpacing": "-0.01em",
+              "fontWeight": "600"
+            }
+          ],
+          "display-lg-mobile": [
+            "36px",
+            {
+              "lineHeight": "44px",
+              "letterSpacing": "-0.01em",
+              "fontWeight": "700"
+            }
+          ],
+          "label-lg": [
+            "14px",
+            {
+              "lineHeight": "20px",
+              "letterSpacing": "0.05em",
+              "fontWeight": "600"
+            }
+          ],
+          "headline-md": [
+            "24px",
+            {
+              "lineHeight": "32px",
+              "fontWeight": "600"
+            }
+          ]
+        }
+      },
+    },
+  }</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 right-0 z-50 bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-20 w-full px-margin flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-lg"><a class="flex items-center gap-space-md group" data-path="accueil" href="#"><div class="h-10 w-10 rounded-lg bg-surface-container-high flex items-center justify-center text-primary group-hover:bg-primary-container group-hover:text-on-primary-container transition-all"><span class="material-symbols-outlined text-[24px]">medical_services</span></div><div class="flex flex-col"><div class="flex items-center gap-space-xs"><span class="font-headline-sm text-headline-sm text-primary tracking-tight font-bold">Dr Younes Jeddin</span><span class="font-label-sm text-label-sm px-space-xs py-0.5 rounded bg-surface-container-highest text-primary font-medium tracking-wide">MD</span></div><span class="font-body-sm text-body-sm text-on-surface-variant">Chirurgie Urologique &amp; Andrologie · Kénitra</span></div></a><div class="hidden xl:flex items-center gap-space-xs pl-space-md"><span class="font-label-sm text-label-sm px-space-sm py-1 rounded-full bg-surface-container-high text-on-surface-variant font-medium">CNOM N° 12480</span><span class="font-label-sm text-label-sm px-space-sm py-1 rounded-full bg-surface-container-high text-on-surface-variant font-medium">Membre AFU</span><span class="font-label-sm text-label-sm px-space-sm py-1 rounded-full bg-surface-container-high text-on-surface-variant font-medium">EAU Fellow</span></div></div><nav class="hidden lg:flex items-center gap-space-xs" data-active-classes="bg-primary-container text-on-primary-container font-semibold rounded-lg"><a class="px-space-md py-2 font-label-lg text-label-lg rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="accueil" href="#">Accueil</a><a class="px-space-md py-2 font-label-lg text-label-lg rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="specialites" href="#">Spécialités</a><a class="px-space-md py-2 font-label-lg text-label-lg rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="atlas-3d" href="#">Atlas 3D</a><a class="px-space-md py-2 font-label-lg text-label-lg rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="honoraires-et-prise-en-charge" href="#">Honoraires &amp; Prise en charge</a><a class="px-space-md py-2 font-label-lg text-label-lg rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="cabinet-et-contact" href="#">Cabinet &amp; Contact</a></nav><div class="flex items-center gap-space-md"><a class="hidden sm:flex items-center gap-space-xs px-space-md py-2 rounded-lg bg-error-container text-on-error-container hover:bg-error hover:text-on-error transition-all shadow-[0_0_16px_rgba(147,0,10,0.35)]" data-path="urgences-colique-nephretique" href="#"><span class="material-symbols-outlined text-[18px]">e911_emergency</span><div class="flex flex-col text-left"><span class="font-label-sm text-label-sm font-bold uppercase tracking-wider">Urgence Calculs 24/7</span><span class="font-label-sm text-label-sm">Colique Néphrétique</span></div></a><div class="flex items-center bg-surface-container-high p-1 rounded-lg gap-1"><a class="px-2 py-1 rounded font-label-sm text-label-sm text-primary font-bold hover:bg-surface-container-highest hover:text-on-surface transition-colors" data-path="accueil" href="#">FR</a><span class="text-outline-variant font-label-sm text-label-sm">|</span><a class="px-2 py-1 rounded font-label-sm text-label-sm text-on-surface-variant hover:bg-surface-container-highest hover:text-on-surface transition-colors" data-path="accueil-ar" href="#">عربي</a></div><a class="flex items-center gap-space-xs px-space-md py-2.5 rounded-lg bg-primary-container text-on-primary-container font-label-lg text-label-lg font-bold hover:bg-primary-fixed hover:text-on-primary-fixed transition-all shadow-[0_0_16px_rgba(32,199,232,0.35)]" data-path="prendre-rdv" href="#"><span class="material-symbols-outlined text-[18px]">calendar_clock</span><span>Prendre RDV</span></a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-surface min-h-screen"><div class="flex flex-col w-full">
+<!-- Top Ambient Glow & Diagnostic Grid Layer -->
+<div class="relative w-full overflow-hidden">
+<div class="absolute -top-32 left-1/4 w-[600px] h-[350px] bg-primary-container/10 blur-[130px] rounded-full pointer-events-none"></div>
+<div class="absolute top-48 right-10 w-[420px] h-[300px] bg-secondary-container/15 blur-[120px] rounded-full pointer-events-none"></div>
+<div class="w-full px-margin-mobile sm:px-margin pt-space-md sm:pt-space-lg pb-space-xl flex flex-col gap-space-lg">
+<!-- Tele-orientation Console Banner -->
+<div class="relative bg-surface-container-low rounded-xl p-space-md sm:p-space-lg shadow-xl overflow-hidden">
+<div class="absolute top-0 right-0 p-space-sm flex items-center gap-space-xs text-on-surface-variant/40 select-none">
+<span class="font-label-sm text-label-sm">HUD::TELE-TRIAGE-NODE_2480</span>
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+</div>
+<div class="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-space-lg">
+<div class="flex items-start sm:items-center gap-space-md">
+<div class="w-16 h-16 rounded-xl bg-surface-container-high flex items-center justify-center p-2 shrink-0 shadow-inner">
+<img alt="Logo Dr Younes Jeddin Chirurgien Urologue" class="max-w-full max-h-full object-contain filter drop-shadow" src="https://lh3.googleusercontent.com/aida/ALJJyrA5XavKKMVdNJ0oDIibRzEyeo_fcMnOuMYGEu2oeOxYgrQ9lsKnyrXWH-LgakQiaBnzWCvkVupgK_fd8-VbO87ulRsEB7Ugn_No0G2tHSPt11235OdakLF1oE_39oP6JLT8ivhMOCiCT2qmgZPursm6lxHLGS28-8Mslam4ofrqGxGdSsG57pTCBYAgke1wyN16_19qOy3L2fKuoboof0EgfkS-_XnSmvlAUDKlUQ2e"/>
+</div>
+<div class="flex flex-col">
+<div class="flex flex-wrap items-center gap-space-xs mb-1">
+<span class="px-2 py-0.5 rounded-full bg-primary/10 text-primary font-label-sm text-label-sm uppercase tracking-wider">Passerelle Médicale Cryptée</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">Conforme CNDP Maroc · SSL-256</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-primary tracking-tight font-bold">
+                Portail Télé-orientation &amp; Transmission de Bilans
+              </h1>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-3xl">
+                Transmettez votre uroscanner, échographie rénale ou bilan biologique en toute confidentialité pour une première évaluation d’orientation chirurgicale personnalisée par le <span class="text-on-surface font-semibold">Dr Younes Jeddin</span>.
+              </p>
+</div>
+</div>
+<!-- Quick Status Pill Indicators -->
+<div class="grid grid-cols-2 sm:grid-cols-2 gap-space-sm w-full lg:w-auto shrink-0">
+<div class="p-space-sm rounded-lg bg-surface-container flex flex-col justify-center">
+<div class="flex items-center gap-1.5 text-primary">
+<span class="material-symbols-outlined text-[16px]">verified_user</span>
+<span class="font-label-sm text-label-sm uppercase font-semibold">Secrétariat Actif</span>
+</div>
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">Moins de 2h</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Délai moyen d’orientation</span>
+</div>
+<div class="p-space-sm rounded-lg bg-surface-container flex flex-col justify-center">
+<div class="flex items-center gap-1.5 text-secondary">
+<span class="material-symbols-outlined text-[16px]">lock</span>
+<span class="font-label-sm text-label-sm uppercase font-semibold">Protocole DICOM</span>
+</div>
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">AES-256</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Stockage souverain</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Emergency vs Programmation Triage Banners (Two-Column Asymmetric) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<!-- Colique Néphrétique 24/7 Red Signal Box -->
+<div class="lg:col-span-5 bg-error-container text-on-error-container rounded-xl p-space-md sm:p-space-lg flex flex-col justify-between shadow-lg relative overflow-hidden group">
+<div class="absolute -right-6 -bottom-6 w-32 h-32 bg-error/20 rounded-full blur-2xl"></div>
+<div class="flex flex-col gap-space-xs relative z-10">
+<div class="flex items-center justify-between">
+<span class="px-space-xs py-0.5 rounded bg-error text-on-error font-label-sm text-label-sm font-bold tracking-widest uppercase flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-white animate-ping"></span>
+                Urgence Critique 24/7
+              </span>
+<span class="font-label-sm text-label-sm text-on-error-container/80">Kénitra &amp; Région</span>
+</div>
+<h2 class="font-headline-md text-headline-md font-bold text-white mt-1">Colique Néphrétique Aiguë</h2>
+<p class="font-body-sm text-body-sm text-on-error-container/90">
+              Douleur brutale lombo-abdominale, vomissements, blocage des urines ou fièvre associée (pyélonéphrite obstructive). Priorité chirurgicale absolue.
+            </p>
+</div>
+<div class="mt-space-md flex flex-col sm:flex-row gap-space-xs relative z-10">
+<a class="flex-1 inline-flex items-center justify-center gap-2 px-space-md py-2.5 rounded-lg bg-on-error text-error-container font-label-md text-label-md font-bold hover:bg-white transition-all shadow-md" href="tel:+212537360000">
+<span class="material-symbols-outlined text-[18px]">call</span>
+<span>Ligne Directe Garde 24/7</span>
+</a>
+<a class="inline-flex items-center justify-center gap-2 px-space-md py-2.5 rounded-lg bg-[#25D366] text-surface-container-lowest font-label-md text-label-md font-bold hover:brightness-110 transition-all shadow-md" href="https://wa.me/212600000000?text=URGENCE%20Colique%20Nephretique" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px]">chat</span>
+<span>WhatsApp Urgence</span>
+</a>
+</div>
+</div>
+<!-- Programmation Laser & Bilan Avancé -->
+<div class="lg:col-span-7 bg-surface-container rounded-xl p-space-md sm:p-space-lg flex flex-col justify-between shadow-md relative">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="px-space-xs py-0.5 rounded bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-bold tracking-wider uppercase">
+                Parcours Mini-Invasif
+              </span>
+<span class="font-label-sm text-label-sm text-primary">Plateau Laser Holmium / Thulium</span>
+</div>
+<h2 class="font-headline-md text-headline-md font-bold text-on-surface mt-1">
+              Deuxième Avis : Calculs Rénaux &amp; Laser de Prostate
+            </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Vous disposez déjà d'un compte-rendu scannographique ou d'une IRM de la prostate ? Téléchargez vos coupes axiales pour confirmer l'indication d'urétéroscopie flexible numérique, lithotritie extracorporelle ou énucléation HoLEP.
+            </p>
+</div>
+<div class="mt-space-md flex items-center gap-space-md pt-space-xs">
+<div class="flex items-center gap-space-xs text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-primary text-[18px]">task_alt</span>
+<span>Évaluation sous 24-48h</span>
+</div>
+<div class="flex items-center gap-space-xs text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-primary text-[18px]">format_image_left</span>
+<span>Zéro partage commercial</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Main Interaction Grid : Safe File Transmission Console (8 Cols) + Doctor Profile & Prep Hub (4 Cols) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-start">
+<!-- Interactive Upload and Triage Form (8 Cols) -->
+<div class="lg:col-span-8 flex flex-col gap-gutter">
+<div class="bg-surface-container rounded-xl p-space-md sm:p-space-xl shadow-xl flex flex-col gap-space-lg">
+<div class="flex flex-col gap-1">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-primary uppercase font-bold tracking-widest flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">cloud_upload</span>
+                  Module de Dépôt Sécurisé CNDP
+                </span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Étape 1 sur 3</span>
+</div>
+<h3 class="font-headline-md text-headline-md font-bold text-on-surface">Sélectionnez et qualifiez votre examen</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Les examens sont traités dans le respect de la charte de déontologie médicale marocaine.</p>
+</div>
+<!-- Exam Type Selection Pill Selector -->
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-sm text-label-sm uppercase font-semibold text-on-surface">1. Type d'examen principal à soumettre *</label>
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-space-xs" id="examTypeSelector">
+<button class="exam-btn text-left p-space-sm rounded-lg bg-surface-container-high text-on-surface hover:bg-surface-container-highest transition-all flex flex-col gap-1 active-selection" data-exam="uroscanner" type="button">
+<div class="flex items-center justify-between">
+<span class="material-symbols-outlined text-primary text-[20px]">radiology</span>
+<span class="w-2.5 h-2.5 rounded-full bg-primary-container"></span>
+</div>
+<span class="font-title-md text-body-md font-bold leading-tight">Uroscanner</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant leading-none">Calculs, uretère, reins</span>
+</button>
+<button class="exam-btn text-left p-space-sm rounded-lg bg-surface-container-high text-on-surface hover:bg-surface-container-highest transition-all flex flex-col gap-1" data-exam="echo" type="button">
+<div class="flex items-center justify-between">
+<span class="material-symbols-outlined text-secondary text-[20px]">monitor_heart</span>
+<span class="w-2.5 h-2.5 rounded-full bg-surface-variant"></span>
+</div>
+<span class="font-title-md text-body-md font-bold leading-tight">Échographie</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant leading-none">Abdomino-pelvienne/vésicale</span>
+</button>
+<button class="exam-btn text-left p-space-sm rounded-lg bg-surface-container-high text-on-surface hover:bg-surface-container-highest transition-all flex flex-col gap-1" data-exam="psa" type="button">
+<div class="flex items-center justify-between">
+<span class="material-symbols-outlined text-primary-fixed text-[20px]">science</span>
+<span class="w-2.5 h-2.5 rounded-full bg-surface-variant"></span>
+</div>
+<span class="font-title-md text-body-md font-bold leading-tight">PSA &amp; Biologie</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant leading-none">PSA libre/total, créatinine</span>
+</button>
+<button class="exam-btn text-left p-space-sm rounded-lg bg-surface-container-high text-on-surface hover:bg-surface-container-highest transition-all flex flex-col gap-1" data-exam="ecbu" type="button">
+<div class="flex items-center justify-between">
+<span class="material-symbols-outlined text-on-surface-variant text-[20px]">biotech</span>
+<span class="w-2.5 h-2.5 rounded-full bg-surface-variant"></span>
+</div>
+<span class="font-title-md text-body-md font-bold leading-tight">ECBU / Urines</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant leading-none">Infection, leucocyturie</span>
+</button>
+<button class="exam-btn text-left p-space-sm rounded-lg bg-surface-container-high text-on-surface hover:bg-surface-container-highest transition-all flex flex-col gap-1" data-exam="irm" type="button">
+<div class="flex items-center justify-between">
+<span class="material-symbols-outlined text-secondary text-[20px]">scan</span>
+<span class="w-2.5 h-2.5 rounded-full bg-surface-variant"></span>
+</div>
+<span class="font-title-md text-body-md font-bold leading-tight">IRM Prostatique</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant leading-none">Score PIRADS, adénome</span>
+</button>
+<button class="exam-btn text-left p-space-sm rounded-lg bg-surface-container-high text-on-surface hover:bg-surface-container-highest transition-all flex flex-col gap-1" data-exam="autre" type="button">
+<div class="flex items-center justify-between">
+<span class="material-symbols-outlined text-outline text-[20px]">folder_special</span>
+<span class="w-2.5 h-2.5 rounded-full bg-surface-variant"></span>
+</div>
+<span class="font-title-md text-body-md font-bold leading-tight">Compte-rendu</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant leading-none">Chirurgie antérieure / Avis</span>
+</button>
+</div>
+</div>
+<!-- Upload Drag & Drop Glass Module -->
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-sm text-label-sm uppercase font-semibold text-on-surface">2. Pièces jointes (Fichiers DICOM, CD-ROM zippé, PDF ou Photos nettes) *</label>
+<div class="p-space-lg rounded-xl bg-surface-container-low text-center flex flex-col items-center justify-center gap-space-sm cursor-pointer hover:bg-surface-container-high/80 transition-all group" id="dropzoneContainer">
+<input accept=".pdf,.jpg,.jpeg,.png,.zip,.dcm" class="hidden" id="examFileInput" multiple="" type="file"/>
+<div class="w-14 h-14 rounded-full bg-surface-container-highest flex items-center justify-center text-primary group-hover:scale-110 transition-transform shadow-md">
+<span class="material-symbols-outlined text-[30px]">file_upload</span>
+</div>
+<div class="flex flex-col">
+<p class="font-title-md text-title-md font-bold text-on-surface">
+                    Glissez vos documents ici ou <span class="text-primary underline underline-offset-4">parcourez vos fichiers</span>
+</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+                    Formats acceptés : PDF, ZIP (Export CD DICOM), JPG, PNG. Taille maximale totale : 75 Mo.
+                  </p>
+</div>
+<!-- Simulated security badge -->
+<div class="mt-2 flex items-center gap-space-xs px-3 py-1 rounded-full bg-surface-container text-on-surface-variant text-label-sm font-label-sm">
+<span class="material-symbols-outlined text-primary text-[14px]">lock_clock</span>
+<span>Chiffrement AES-256 bout-en-bout avant transfert</span>
+</div>
+</div>
+<!-- Uploading file items preview -->
+<div class="flex flex-col gap-1.5 mt-2" id="uploadedFilesList">
+<div class="p-space-sm rounded-lg bg-surface-container-low flex items-center justify-between text-body-sm">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-primary text-[20px]">description</span>
+<div class="flex flex-col">
+<span class="text-on-surface font-semibold text-body-sm">Exemple_Scanner_Renal_Lithiase.pdf</span>
+<span class="text-on-surface-variant text-body-sm">3.8 Mo · Vérification intégrité validée</span>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded bg-surface-container-highest text-primary font-label-sm text-label-sm">Prêt</span>
+</div>
+</div>
+</div>
+<!-- Patient Symptoms & Clinical Description -->
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-sm text-label-sm uppercase font-semibold text-on-surface">3. Symptômes actuels &amp; Contexte clinique</label>
+<!-- Quick Triage Tags Checklist -->
+<div class="flex flex-wrap gap-1.5 mb-1">
+<label class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container-low hover:bg-surface-container-high cursor-pointer text-body-sm text-on-surface select-none">
+<input class="accent-primary" name="symptom" type="checkbox" value="colique"/>
+<span>Douleur lombo-abdominale aiguë</span>
+</label>
+<label class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container-low hover:bg-surface-container-high cursor-pointer text-body-sm text-on-surface select-none">
+<input class="accent-primary" name="symptom" type="checkbox" value="hematurie"/>
+<span>Sang dans les urines (Hématurie)</span>
+</label>
+<label class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container-low hover:bg-surface-container-high cursor-pointer text-body-sm text-on-surface select-none">
+<input class="accent-primary" name="symptom" type="checkbox" value="fievre"/>
+<span>Fièvre &gt; 38°C / Frissons</span>
+</label>
+<label class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container-low hover:bg-surface-container-high cursor-pointer text-body-sm text-on-surface select-none">
+<input class="accent-primary" name="symptom" type="checkbox" value="blocage"/>
+<span>Jet urinaire affaibli / Blocage</span>
+</label>
+<label class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container-low hover:bg-surface-container-high cursor-pointer text-body-sm text-on-surface select-none">
+<input class="accent-primary" name="symptom" type="checkbox" value="calcul_connu"/>
+<span>Antécédent de calcul expulsé</span>
+</label>
+</div>
+<textarea class="w-full p-space-sm rounded-lg bg-surface-container-low text-on-surface placeholder:text-on-surface-variant/50 focus:outline-none focus:ring-1 focus:ring-primary font-body-md text-body-md" placeholder="Décrivez succinctement la date d'apparition des douleurs, les traitements antalgiques déjà pris, ou la question spécifique pour le Dr Younes Jeddin..." rows="3"></textarea>
+</div>
+<!-- Patient Information & Confidential Return Channel -->
+<div class="flex flex-col gap-space-sm pt-2">
+<label class="font-label-sm text-label-sm uppercase font-semibold text-on-surface">4. Coordonnées et modalité de contact souhaitée *</label>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-sm">
+<input class="p-space-sm rounded-lg bg-surface-container-low text-on-surface placeholder:text-on-surface-variant/50 font-body-md text-body-md focus:outline-none focus:ring-1 focus:ring-primary" placeholder="Nom et Prénom du patient *" required="" type="text"/>
+<input class="p-space-sm rounded-lg bg-surface-container-low text-on-surface placeholder:text-on-surface-variant/50 font-body-md text-body-md focus:outline-none focus:ring-1 focus:ring-primary" placeholder="Numéro de Téléphone (WhatsApp actif) *" required="" type="tel"/>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-sm">
+<input class="p-space-sm rounded-lg bg-surface-container-low text-on-surface placeholder:text-on-surface-variant/50 font-body-md text-body-md focus:outline-none focus:ring-1 focus:ring-primary" placeholder="Ville de résidence (ex: Kénitra, Rabat, Sidi Kacem...)" type="text"/>
+<div class="flex items-center gap-space-xs p-space-sm rounded-lg bg-surface-container-low">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Retour par :</span>
+<label class="flex items-center gap-1 font-body-sm text-body-sm text-on-surface cursor-pointer">
+<input checked="" class="accent-primary" name="contactChannel" type="radio" value="whatsapp"/>
+<span>WhatsApp</span>
+</label>
+<label class="flex items-center gap-1 font-body-sm text-body-sm text-on-surface cursor-pointer ml-2">
+<input class="accent-primary" name="contactChannel" type="radio" value="appel"/>
+<span>Appel Téléphonique</span>
+</label>
+</div>
+</div>
+</div>
+<!-- Legal Checkbox and Submission Button -->
+<div class="flex flex-col gap-space-md pt-space-xs">
+<label class="flex items-start gap-2.5 cursor-pointer text-body-sm text-on-surface-variant">
+<input checked="" class="accent-primary mt-1" required="" type="checkbox"/>
+<span>
+                  J'atteste transmettre ces informations médicales pour une démarche d'orientation pré-opératoire et j'autorise le Dr Younes Jeddin et son équipe soignante à consulter ces éléments dans le strict secret médical (Loi 09-08 CNDP).
+                </span>
+</label>
+<div class="flex flex-col sm:flex-row items-center justify-between gap-space-md">
+<div class="flex items-center gap-2 text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-primary text-[18px]">verified</span>
+<span>Sécrétariat médical basé à Kénitra · Pas de sous-traitance</span>
+</div>
+<button class="w-full sm:w-auto px-space-xl py-3 rounded-lg bg-primary-container text-on-primary-container font-label-lg text-label-lg font-bold hover:bg-primary-fixed hover:text-on-primary-fixed transition-all flex items-center justify-center gap-2 shadow-lg" id="submitTriageBtn" type="button">
+<span class="material-symbols-outlined text-[20px]">send</span>
+<span>Transmettre mon Dossier Médical</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Ethics & Deontology Banner (Strict Compliance Maroc) -->
+<div class="p-space-md rounded-xl bg-surface-container-low flex items-start gap-space-md">
+<span class="material-symbols-outlined text-secondary text-[28px] shrink-0">gavel</span>
+<div class="flex flex-col">
+<span class="font-title-md text-title-md text-on-surface font-semibold">Information &amp; Déontologie Médicale</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+                Ce service de télé-orientation a pour objectif de guider le patient, de planifier les actes nécessaires (urétéroscopie laser, lithotritie, chirurgie prostatique) et de prioriser les cas d'urgence douloureuse. Il ne remplace en aucun cas l’examen physique direct en consultation au cabinet.
+              </p>
+</div>
+</div>
+</div>
+<!-- Sidebar Hub : Doctor Card, Direct WhatsApp & Pre-Operative Preparation Kits (4 Cols) -->
+<div class="lg:col-span-4 flex flex-col gap-gutter">
+<!-- Doctor Snapshot Card with Actual Photograph -->
+<div class="bg-surface-container rounded-xl overflow-hidden shadow-xl flex flex-col">
+<div class="relative w-full h-72 overflow-hidden bg-surface-container-high">
+<img alt="Dr Younes Jeddin Chirurgien Urologue Kénitra à son bureau" class="w-full h-full object-cover object-top hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFPmkUdmkBTcML-I5mAzVfqOyPBMlvXejcGsIfw5nSuSxLlOLeOvsY3JY9yf06pnGoio_jh3-wjhq5duW0QpCr_b6zDQqNqmqBQ-KDjoCtHgTmdpmHP0rEjLQkwclRfunaD8VrzuDcv1N3stAz6wKxtyGOabcK5ujZCdvV-fYQ_096YoskuiGnl4tCAKoDfDy5eulrVVe1vinkhTVLpUnn80kaalwrKz8KFyM3tZBxL3BxVibCeGuHng"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-transparent to-transparent"></div>
+<div class="absolute bottom-3 left-3 right-3 flex items-center justify-between text-white">
+<span class="px-2 py-0.5 rounded bg-surface-container-lowest/80 backdrop-blur-md font-label-sm text-label-sm text-primary uppercase font-bold">
+                  Praticien Référent
+                </span>
+<span class="font-label-sm text-label-sm text-on-surface/90">Cabinet Kénitra</span>
+</div>
+</div>
+<div class="p-space-md flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<h3 class="font-headline-sm text-headline-sm font-bold text-on-surface">Dr Younes Jeddin</h3>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-surface-container-high text-primary">CNOM 12480</span>
+</div>
+<p class="font-body-sm text-body-sm text-primary">
+                Chirurgien Urologue &amp; Andrologue
+              </p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Spécialiste de la lithiase urinaire par urétéroscopie laser, chirurgie de la prostate et santé masculine. Ancien Praticien des Hôpitaux Universitaires.
+              </p>
+<div class="pt-space-xs flex flex-col gap-1.5">
+<div class="flex items-center gap-2 text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-primary text-[18px]">location_on</span>
+<span>45 Avenue Mohammed V, Kénitra</span>
+</div>
+<div class="flex items-center gap-2 text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-primary text-[18px]">schedule</span>
+<span>Lun - Ven : 09h00 - 18h30</span>
+</div>
+</div>
+<!-- Direct WhatsApp Hotline Button -->
+<a class="mt-space-sm w-full py-2.5 px-space-md rounded-lg bg-[#25D366] text-surface-container-lowest font-label-md text-label-md font-bold flex items-center justify-center gap-2 hover:brightness-105 transition-all shadow-md" href="https://wa.me/212600000000?text=Bonjour%20Dr%20Jeddin%2C%20je%20souhaite%20un%20renseignement%20pour%20une%20orientation%20urologique" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+<span>Échanger sur WhatsApp Dédié</span>
+</a>
+</div>
+</div>
+<!-- Pre-Operative Preparation & Checklists Download Hub -->
+<div class="bg-surface-container rounded-xl p-space-md shadow-lg flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-primary uppercase font-bold tracking-wider flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">assignment_turned_in</span>
+                Espace Pré-Opératoire
+              </span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">4 protocoles</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm font-semibold text-on-surface">
+              Consignes &amp; Documents à Télécharger
+            </h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Téléchargez les fiches explicatives validées par le Dr Jeddin avant votre intervention ou endoscopie :
+            </p>
+<div class="flex flex-col gap-space-xs">
+<!-- Item 1 -->
+<div class="p-space-sm rounded-lg bg-surface-container-low flex items-center justify-between hover:bg-surface-container-high transition-colors group">
+<div class="flex items-center gap-space-xs">
+<div class="w-8 h-8 rounded bg-surface-container-highest flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">no_food</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-semibold text-on-surface group-hover:text-primary transition-colors">Règles du Jeûne Pré-Opératoire</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">6h avant anesthésie · Eau &amp; Repas</span>
+</div>
+</div>
+<button class="p-1 rounded text-primary hover:bg-surface-container" title="Télécharger le protocole PDF" type="button">
+<span class="material-symbols-outlined text-[20px]">download</span>
+</button>
+</div>
+<!-- Item 2 -->
+<div class="p-space-sm rounded-lg bg-surface-container-low flex items-center justify-between hover:bg-surface-container-high transition-colors group">
+<div class="flex items-center gap-space-xs">
+<div class="w-8 h-8 rounded bg-surface-container-highest flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[18px]">medication</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-semibold text-on-surface group-hover:text-primary transition-colors">Gestion des Anticoagulants</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Protocole d'arrêt Sintrom / Plavix / AOD</span>
+</div>
+</div>
+<button class="p-1 rounded text-primary hover:bg-surface-container" title="Télécharger le protocole PDF" type="button">
+<span class="material-symbols-outlined text-[20px]">download</span>
+</button>
+</div>
+<!-- Item 3 -->
+<div class="p-space-sm rounded-lg bg-surface-container-low flex items-center justify-between hover:bg-surface-container-high transition-colors group">
+<div class="flex items-center gap-space-xs">
+<div class="w-8 h-8 rounded bg-surface-container-highest flex items-center justify-center text-primary-fixed">
+<span class="material-symbols-outlined text-[18px]">save_as</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-semibold text-on-surface group-hover:text-primary transition-colors">Préparation Urétéroscopie Laser</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">ECBU stérile obligatoire de moins de 8 jours</span>
+</div>
+</div>
+<button class="p-1 rounded text-primary hover:bg-surface-container" title="Télécharger le protocole PDF" type="button">
+<span class="material-symbols-outlined text-[20px]">download</span>
+</button>
+</div>
+<!-- Item 4 -->
+<div class="p-space-sm rounded-lg bg-surface-container-low flex items-center justify-between hover:bg-surface-container-high transition-colors group">
+<div class="flex items-center gap-space-xs">
+<div class="w-8 h-8 rounded bg-surface-container-highest flex items-center justify-center text-on-surface">
+<span class="material-symbols-outlined text-[18px]">receipt_long</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-semibold text-on-surface group-hover:text-primary transition-colors">Pièces Administratives &amp; Mutuelles</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Prise en charge CNOPS, CNSS, Assurances privées</span>
+</div>
+</div>
+<button class="p-1 rounded text-primary hover:bg-surface-container" title="Télécharger le protocole PDF" type="button">
+<span class="material-symbols-outlined text-[20px]">download</span>
+</button>
+</div>
+</div>
+<!-- Pre-Op Consultation Booking Button -->
+<a class="w-full py-2.5 rounded-lg bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-label-md text-label-md font-semibold flex items-center justify-center gap-2 transition-all" data-path="prendre-rdv" href="#">
+<span class="material-symbols-outlined text-[18px]">calendar_add_on</span>
+<span>Prendre RDV Pré-Opératoire Direct</span>
+</a>
+</div>
+<!-- Convention & Assurance Badges Section -->
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase font-bold tracking-wider">Tiers-Payant &amp; Accords Cliniques</span>
+<div class="flex flex-wrap gap-1.5 mt-1">
+<span class="px-2.5 py-1 rounded-md bg-surface-container text-on-surface font-label-sm text-label-sm font-semibold">CNOPS</span>
+<span class="px-2.5 py-1 rounded-md bg-surface-container text-on-surface font-label-sm text-label-sm font-semibold">CNSS / AMO</span>
+<span class="px-2.5 py-1 rounded-md bg-surface-container text-on-surface font-label-sm text-label-sm font-semibold">RMA Watanya</span>
+<span class="px-2.5 py-1 rounded-md bg-surface-container text-on-surface font-label-sm text-label-sm font-semibold">Saham / Sanlam</span>
+<span class="px-2.5 py-1 rounded-md bg-surface-container text-on-surface font-label-sm text-label-sm font-semibold">Wafa Assurance</span>
+<span class="px-2.5 py-1 rounded-md bg-surface-container text-on-surface font-label-sm text-label-sm font-semibold">AtlantaSanad</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+              Dossiers de prise en charge chirurgicale établis directement au secrétariat du Dr Jeddin pour la clinique conventionnée de votre choix.
+            </p>
+</div>
+</div>
+</div>
+<!-- Diagnostic Lithiasis Visualizer HUD Widget (Educational Patient Interface) -->
+<div class="w-full bg-surface-container rounded-xl p-space-md sm:p-space-lg shadow-xl relative overflow-hidden">
+<div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-space-md mb-space-md">
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[20px]">view_in_ar</span>
+<span class="font-label-sm text-label-sm text-primary uppercase font-bold tracking-wider">Interprétation de votre Bilan</span>
+</div>
+<h3 class="font-headline-md text-headline-md font-bold text-on-surface">Comprendre les Métriques Clés de l'Uroscanner</h3>
+</div>
+<span class="font-label-sm text-label-sm px-space-sm py-1 rounded bg-surface-container-high text-on-surface-variant">Barème indicatif AFU / EAU</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<div class="p-space-md rounded-lg bg-surface-container-low flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Taille du Calcul</span>
+<div class="flex items-baseline gap-1">
+<span class="font-headline-lg text-headline-lg font-bold text-primary">&lt; 6 mm</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">80% de chance d'expulsion spontanée sous traitement médical expulsif et hydratation contrôlée.</p>
+</div>
+<div class="p-space-md rounded-lg bg-surface-container-low flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Calcul Obstruction</span>
+<div class="flex items-baseline gap-1">
+<span class="font-headline-lg text-headline-lg font-bold text-secondary">7 - 20 mm</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Indication standard d'Urétéroscopie Flexible Laser ou Lithotritie Extracorporelle (LEC).</p>
+</div>
+<div class="p-space-md rounded-lg bg-surface-container-low flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Densité Scannographique</span>
+<div class="flex items-baseline gap-1">
+<span class="font-headline-lg text-headline-lg font-bold text-primary-fixed">&gt; 1000 HU</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Calcul très dur (oxalate de calcium monohydraté) orientant vers la pulvérisation laser haute puissance.</p>
+</div>
+<div class="p-space-md rounded-lg bg-surface-container-low flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">PSA Total</span>
+<div class="flex items-baseline gap-1">
+<span class="font-headline-lg text-headline-lg font-bold text-on-surface">4 - 10 ng/ml</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Zone grise nécessitant le calcul du ratio PSA libre/total et une IRM multiparamétrique de la prostate.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script>
+  // Dynamic Exam selector toggle
+  const examButtons = document.querySelectorAll('.exam-btn');
+  examButtons.forEach(btn => {
+    btn.addEventListener('click', () => {
+      examButtons.forEach(b => {
+        b.classList.remove('bg-surface-container-highest', 'ring-1', 'ring-primary');
+        const indicator = b.querySelector('span.rounded-full');
+        if (indicator) indicator.className = 'w-2.5 h-2.5 rounded-full bg-surface-variant';
+      });
+      btn.classList.add('bg-surface-container-highest', 'ring-1', 'ring-primary');
+      const activeIndicator = btn.querySelector('span.rounded-full');
+      if (activeIndicator) activeIndicator.className = 'w-2.5 h-2.5 rounded-full bg-primary-container';
+    });
+  });
+
+  // Drag and drop visual feedback
+  const dropzone = document.getElementById('dropzoneContainer');
+  const fileInput = document.getElementById('examFileInput');
+  const filesList = document.getElementById('uploadedFilesList');
+
+  if (dropzone && fileInput) {
+    dropzone.addEventListener('click', () => fileInput.click());
+
+    ['dragenter', 'dragover'].forEach(eventName => {
+      dropzone.addEventListener(eventName, (e) => {
+        e.preventDefault();
+        dropzone.classList.add('bg-surface-container-highest');
+      });
+    });
+
+    ['dragleave', 'drop'].forEach(eventName => {
+      dropzone.addEventListener(eventName, (e) => {
+        e.preventDefault();
+        dropzone.classList.remove('bg-surface-container-highest');
+      });
+    });
+
+    dropzone.addEventListener('drop', (e) => {
+      const files = e.dataTransfer.files;
+      handleFiles(files);
+    });
+
+    fileInput.addEventListener('change', () => {
+      handleFiles(fileInput.files);
+    });
+  }
+
+  function handleFiles(files) {
+    if (!files.length) return;
+    for (let i = 0; i < files.length; i++) {
+      const file = files[i];
+      const fileSize = (file.size / (1024 * 1024)).toFixed(2) + ' Mo';
+      const fileCard = document.createElement('div');
+      fileCard.className = 'p-space-sm rounded-lg bg-surface-container-low flex items-center justify-between text-body-sm transition-all';
+      fileCard.innerHTML = `
+        <div class="flex items-center gap-space-sm truncate">
+          <span class="material-symbols-outlined text-primary text-[20px]">check_circle</span>
+          <div class="flex flex-col truncate">
+            <span class="text-on-surface font-semibold text-body-sm truncate">${file.name}</span>
+            <span class="text-on-surface-variant text-body-sm">${fileSize} · Fichier vérifié prêt à l'envoi</span>
+          </div>
+        </div>
+        <span class="px-2 py-0.5 rounded bg-surface-container-highest text-primary font-label-sm text-label-sm shrink-0">Ajouté</span>
+      `;
+      filesList.appendChild(fileCard);
+    }
+  }
+
+  // Interactive submit micro-feedback
+  const submitBtn = document.getElementById('submitTriageBtn');
+  if (submitBtn) {
+    submitBtn.addEventListener('click', () => {
+      submitBtn.innerHTML = `
+        <span class="material-symbols-outlined text-[20px] animate-spin">sync</span>
+        <span>Cryptage & Transmission en cours...</span>
+      `;
+      setTimeout(() => {
+        submitBtn.className = 'w-full sm:w-auto px-space-xl py-3 rounded-lg bg-[#25D366] text-surface-container-lowest font-label-lg text-label-lg font-bold flex items-center justify-center gap-2 shadow-lg';
+        submitBtn.innerHTML = `
+          <span class="material-symbols-outlined text-[20px]">done_all</span>
+          <span>Dossier Transmis avec Succès</span>
+        `;
+      }, 1200);
+    });
+  }
+</script></main><footer class="w-full bg-surface-container-lowest text-on-surface pt-space-xl pb-space-lg shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="w-full px-margin flex flex-col gap-space-xl"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter"><div class="flex flex-col gap-space-md"><div class="flex items-center gap-space-sm"><div class="h-8 w-8 rounded-lg bg-surface-container-high flex items-center justify-center text-primary"><span class="material-symbols-outlined text-[20px]">vital_signs</span></div><span class="font-headline-sm text-headline-sm text-primary font-bold">Dr Younes Jeddin</span></div><p class="font-body-sm text-body-sm text-on-surface-variant">Chirurgien Urologue &amp; Andrologue qualifié. Ancien Interne et Praticien Hospitalier des Hôpitaux Universitaires. Pôle d'excellence en endo-urologie, chirurgie mini-invasive du rein, lithiases urinaires et santé reproductive masculine.</p><div class="flex flex-col gap-space-xs"><span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Accréditations Officielles</span><div class="flex flex-wrap gap-space-xs"><span class="font-label-sm text-label-sm px-space-sm py-0.5 rounded bg-surface-container text-on-surface-variant">CNOM N° 12480</span><span class="font-label-sm text-label-sm px-space-sm py-0.5 rounded bg-surface-container text-on-surface-variant">Société Marocaine d'Urologie</span><span class="font-label-sm text-label-sm px-space-sm py-0.5 rounded bg-surface-container text-on-surface-variant">AFU / EAU</span></div></div></div><div class="flex flex-col gap-space-md"><span class="font-headline-sm text-headline-sm text-on-surface font-semibold">Spécialités Chirurgicales</span><div class="flex flex-col gap-space-xs"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="calculs-urinaires-laser" href="#">Lithiase Urinaire &amp; Urétéroscopie Laser</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="chirurgie-prostate" href="#">Adénome &amp; Cancer de la Prostate (Laser / Mini-invasif)</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="andrologie-fertilite" href="#">Andrologie, Troubles de l'Érection &amp; Fertilité Masculine</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="urologie-femme" href="#">Incontinence Urinaire &amp; Prolapsus Féminin</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="chirurgie-cancérologique-urologique" href="#">Oncologie Urologique (Rein, Vessie, Testicule)</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="atlas-3d" href="#">Consultation Interactive Atlas 3D</a></div></div><div class="flex flex-col gap-space-md"><span class="font-headline-sm text-headline-sm text-on-surface font-semibold">Urgences &amp; Garde Kénitra</span><div class="p-space-md rounded-xl bg-surface-container-low flex flex-col gap-space-sm"><div class="flex items-center gap-space-xs text-error"><span class="material-symbols-outlined text-[20px]">emergency</span><span class="font-label-md text-label-md font-bold uppercase tracking-wider">Colique Néphrétique Aiguë</span></div><p class="font-body-sm text-body-sm text-on-surface-variant">Douleur rénale intense, blocage mictionnel ou hématurie soudaine. Prise en charge hospitalière prioritaire 24/7.</p><a class="inline-flex items-center justify-center px-space-md py-2 rounded-lg bg-surface-container-high text-primary hover:bg-surface-container-highest hover:text-on-surface font-label-md text-label-md transition-colors" data-path="urgences-colique-nephretique" href="#">Ligne Urgences Clinique</a></div><div class="flex flex-col gap-space-xs"><span class="font-body-sm text-body-sm text-on-surface-variant">Cabinet: 45 Avenue Mohammed V, Kénitra</span><span class="font-body-sm text-body-sm text-on-surface-variant">Tél Cabinet: +212 5 37 36 XX XX</span><span class="font-body-sm text-body-sm text-on-surface-variant">Secrétariat: Lundi - Vendredi (09h00 - 18h30)</span></div></div><div class="flex flex-col gap-space-md"><span class="font-headline-sm text-headline-sm text-on-surface font-semibold">Cadre Déontologique &amp; Accès</span><p class="font-body-sm text-body-sm text-on-surface-variant">Ce site respecte strictement les recommandations du Conseil National de l'Ordre des Médecins du Maroc. Il a pour vocation exclusive l'information médicale scientifique des patients et ne remplace pas une consultation médicale directe.</p><div class="flex flex-col gap-space-xs"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="honoraires-et-prise-en-charge" href="#">Conventions CNOPS, CNSS, Assurances</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="mentions-legales" href="#">Mentions Légales &amp; Charte Déontologique</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" data-path="confidentialite-donnees" href="#">Protection des Données Médicales CNDP</a></div></div></div><div class="flex flex-col sm:flex-row items-center justify-between gap-space-md pt-space-lg text-on-surface-variant"><span class="font-body-sm text-body-sm">© 2025 Cabinet de Chirurgie Urologique &amp; Andrologie - Dr Younes Jeddin. Tous droits réservés.</span><div class="flex items-center gap-space-md font-label-sm text-label-sm"><a class="hover:text-primary transition-colors" data-path="mentions-legales" href="#">Ordre des Médecins</a><span class="text-outline-variant">•</span><a class="hover:text-primary transition-colors" data-path="confidentialite-donnees" href="#">Confidentialité CNDP</a><span class="text-outline-variant">•</span><a class="hover:text-primary transition-colors" data-path="cabinet-et-contact" href="#">Accès Cabinet Kénitra</a></div></div></div></footer></body></html>
